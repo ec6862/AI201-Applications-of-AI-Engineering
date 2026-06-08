@@ -87,6 +87,7 @@ def retrieve(query, n_results=N_RESULTS):
     ]
 
     for chunk in chunks:
+        print(f"Question: {query}")
         print(f"[{chunk['game']}] (dist: {chunk['distance']:.3f}) {chunk['text'][:80]}...")
 
     return chunks

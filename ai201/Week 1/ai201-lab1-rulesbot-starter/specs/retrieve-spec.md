@@ -109,14 +109,14 @@ Tradeoffs for returning all of 'n_results' regardless of how relevant they are i
 **Test query and top result returned:**
 
 ```
-Query: [your test query]
-Top result game: [game name]
-Distance score: [score]
-Does it make sense? [yes / no / explain]
+Query: What happens if you roll a 7 in Catan?
+Top result game: [Catan]
+Distance score: [0.471] 
+Does it make sense? [yes / no / explain] ==> yes
 ```
 
 **One thing about the query results that surprised you:**
 
 ```
-[your answer here]
+My distances were rather quite off from the 'healthy' expectations (mine were around 0.4-0.6).
 ```
