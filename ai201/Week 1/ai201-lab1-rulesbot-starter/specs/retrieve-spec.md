@@ -55,7 +55,12 @@ Results should be ordered from most to least relevant (lowest to highest distanc
 *Sketch out what one item in your return list looks like as a concrete example. Where does each field come from in the query results?*
 
 ```
-[your answer here]
+Question: Where do apples grow?
+
+Item:
+    text: ["Apples grow on trees."]
+    game: ["Earth"]
+    distance: [0.15]
 ```
 
 ---
@@ -65,7 +70,12 @@ Results should be ordered from most to least relevant (lowest to highest distanc
 *`_collection.query()` returns nested lists. Describe what index you need to access to get the actual list of results for a single query, and why the nesting exists.*
 
 ```
-[your answer here]
+BEFORE:
+Given a nested list by 'collection.query(), the index we need to get the actual list of results for a single query would be [i][0], where i represents the index of the queries returned, and 0 represents the text of the query we are in. 
+
+The nesting matters because retrieve() returns a list of dictionaries the size of n_results. Each dictionary is its own query, with its text, game, and distance. What this means is that for one call of retrieve() where n_results = 5, we get 5 chunks of queries, ordered by the smallest distance. In order to find what we are looking for, we need to check every text from each query, starting from the smallest distance, and see if the text answers our question (or query).
+
+AFTER:
 ```
 
 ---
@@ -75,7 +85,9 @@ Results should be ordered from most to least relevant (lowest to highest distanc
 *Will you filter out results above a certain distance score, or return all `n_results` regardless of how relevant they are? What are the tradeoffs of each approach?*
 
 ```
-[your answer here]
+The tradeoffs of filtering results above a certain distance score is that if we do not find the answer to the query that we have, we will have ran out of options and potentially remove the answer from the set itself. This means that because we filtered results, theres a chance that the answer we might need has been filtered, and if the model doesn't know where to get the information from (or it doesn't exist in our query set), it will hallucinate and make up something on the spot. 
+
+Tradeoffs for returning all of 'n_results' regardless of how relevant they are is that if the number is too big, we run the risk of overwhelming the model with information, and cause it to hallucinate, or make it find a solution that may not be accurate enough. This can lead the model to make up its own answers, or misinform us because it doesn't know how to understand all the information at once.
 ```
 
 ---
