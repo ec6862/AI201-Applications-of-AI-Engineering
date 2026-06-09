@@ -42,7 +42,12 @@ Returns a fallback string (not an error) when `retrieved_chunks` is empty.
 *How will you format the retrieved chunks before passing them to the LLM? Describe the structure — not the code. Consider: will you label chunks by game? Include distance scores? Separate chunks with delimiters?*
 
 ```
-[your answer here]
+Format:
+
+The chunks will be formatted as seen below:
+Game: [game name]
+Text: [text]
+Distance: [distance]    
 ```
 
 ---
@@ -52,7 +57,11 @@ Returns a fallback string (not an error) when `retrieved_chunks` is empty.
 *Write the exact system prompt instruction you will use to prevent the model from answering beyond the retrieved text. This is the most important design decision in this function.*
 
 ```
-[your answer here]
+First draft:
+Answer strictly on information provided by the retrieved text. Any information outside of the retrieved text is strictly forbidden and must be discarded. If any information within the answer does not come from the retrieved text, explicitly state so in the answer. 
+
+Edited using Claude:
+Answer strictly on information provided by the retrieved text. Any information outside of the retrieved text is strictly forbidden and must not be used in the answer. Any answer provided must directly include the source -- do not infer, extrapolate, or fill gaps with general knowledge. If the retrieved text does not contain the answer, say the answer is not found in the retrieved text -- do not supply from other sources. 
 ```
 
 ---
