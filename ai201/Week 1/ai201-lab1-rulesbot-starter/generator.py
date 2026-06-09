@@ -35,5 +35,33 @@ def generate_response(query, retrieved_chunks):
             "Try rephrasing your question — or check that your ingestion pipeline is working."
         )
 
-    # Your implementation here.
-    return "⚙️ Response generation not yet implemented. Complete Milestone 3 to activate answers."
+    # Grounding instruction (system prompt) — from generate-response-spec.md
+    system_prompt = (
+        "Answer strictly on information provided by the retrieved text. Any "
+        "information outside of the retrieved text is strictly forbidden and "
+        "must not be used in the answer. Any answer provided must directly "
+        "include the source -- do not infer, extrapolate, or fill gaps with "
+        "general knowledge. If the retrieved text does not contain the answer, "
+        "say the answer is not found in the retrieved text -- do not supply "
+        "from other sources."
+    )
+
+    # Context block — formatted per the spec's context-formatting field
+    context = "\n\n".join(
+        f"Game: {chunk['game']}\n"
+        f"Text: {chunk['text']}\n"
+        f"Distance: {chunk['distance']}"
+        for chunk in retrieved_chunks
+    )
+
+    user_message = f"Context:\n{context}\n\nQuestion: {query}"
+
+    response = _client.chat.completions.create(
+        model=LLM_MODEL,
+        messages=[
+            {"role": "system", "content": system_prompt},
+            {"role": "user", "content": user_message},
+        ],
+    )
+
+    return response.choices[0].message.content
