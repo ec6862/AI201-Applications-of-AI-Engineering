@@ -1,0 +1,64 @@
+TOPIC: Student reviews of CS professors at Binghamton University
+
+1. Mike Lewis: https://www.ratemyprofessors.com/professor/166445
+2. Zerksis Umrigar: https://www.ratemyprofessors.com/professor/1582121
+3. Thomas Bartenstein: https://www.ratemyprofessors.com/professor/1789308
+4. George Weinschenk: https://www.ratemyprofessors.com/professor/1549122
+5. David Garrison: https://www.ratemyprofessors.com/professor/556289
+6. Jeremy Blackburn: https://www.ratemyprofessors.com/professor/2683571
+7. Kenneth Chiu: https://www.ratemyprofessors.com/professor/932699
+8. Lijun Yin: https://www.ratemyprofessors.com/professor/181536
+9. Steven Moore: https://www.ratemyprofessors.com/professor/1962969
+10. Patrick Madden: https://www.ratemyprofessors.com/professor/140813
+
+Summary of Domain:
+The domain I chose was "Student Reviews of CS Professors at Binghamton University". I specifically chose 10 professors that I took over the years,
+and had lots of reviews under their page (10+). Most of them were relatively good, but there are some bad apples with a few of them. I also took 
+a few professors that had few ratings (~10), while some had more (~50+). The knowledge is hard to find otherwise as students often communicate about
+their professors either in-person, online in their own conversations, or to each other. Ratemyprofessors is the only site that you are able to accurately
+know what else goes on in a professor's classroom, outside of contacting students otherwise.
+
+5 Specific questions:
+
+1. Which professor is the best to take for CS110?
+2. Which professor uses outside materials in their course?
+3. Are there any courses that have open-book tests?
+4. What types of projects are taught in Binghamton for CS?
+
+"Which CS professor assigns projects that take the most time outside of class?"
+
+
+"Is it possible to pass [Professor's Name]'s class without reading the textbook?" 
+
+"Does [Professor's Name] assign weekly coding homework, or is it just a few big projects?"
+
+"How heavy is the workload for [Course Number] compared to when other professors teach it?"
+
+Exam Expectations & Realities
+
+"What does [Professor's Name] actually want to see on their programming exams?" 
+
+"Are [Professor's Name]'s exams multiple choice, or do we have to write code on paper?"
+
+
+"Does [Professor's Name] curve the midterms, or is the grading incredibly harsh?" 
+
+"Are the exam questions similar to the practice exams, or are they completely different?"
+
+Teaching Styles & Lecture Quality
+
+"Which CS professor gives the most useful, detailed feedback on coding assignments?" 
+
+"Does [Professor's Name] live-code during lectures, or do they just read off PowerPoint slides?"
+
+"Is [Professor's Name] helpful during office hours if you get stuck on a segmentation fault?"
+
+"Which professor is recommended for students who have absolutely no prior coding experience?"
+
+Language, Tools, & Coding Logistics
+
+"What programming language does [Professor's Name] use for the core projects?" 
+
+"Does [Professor's Name] allow the use of AI tools like GitHub Copilot or ChatGPT for homework?"
+
+"Does this professor grade strictly on code optimization, or do you get partial credit if it just runs?"

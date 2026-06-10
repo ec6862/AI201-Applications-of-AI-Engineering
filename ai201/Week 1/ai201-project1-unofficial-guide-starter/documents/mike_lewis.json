@@ -1,0 +1,339 @@
+{
+  "professor": "Mike Lewis",
+  "source": "RateMyProfessors",
+  "url": "https://www.ratemyprofessors.com/professor/166445",
+  "department": "Computer Science",
+  "overall_rating": 4,
+  "num_ratings": 46,
+  "reviews": [
+    {
+      "text": "Exams were more tests of your english comprehension skills than of the actual content. Lectures are somewhat helpful and his teaching is okay, nothing super outstanding imo. Coding Projects and quizzes were light even without AI.",
+      "score": 4,
+      "difficulty": 3,
+      "date": "2026-05-23",
+      "course": "CS310"
+    },
+    {
+      "text": "Breaks down the material and makes it easy to understand. Has a sense of humor, so class isn't always boring. He is the head of the CS department, so he knows the subject really well, but he is also extremely busy.",
+      "score": 5,
+      "difficulty": 2,
+      "date": "2025-12-12",
+      "course": "CS310"
+    },
+    {
+      "text": "Prof. Lewis is amazing!! Exams and projects are relatively difficult, but he makes up for that by curving at the end (depending on how bad overall scores are) and giving extra time for projects. Aside from that, he's a really caring professor and puts his students first. Exam and quiz content are also straight from lecture.",
+      "score": 5,
+      "difficulty": 4,
+      "date": "2025-02-06",
+      "course": "CS350"
+    },
+    {
+      "text": "The course is 310, but he was solid. Projects are a HUGE part of your grade, so start them early and don't underestimate them. Use your TA/CA on projects and do decently well on the quizzes/exams, and you shouldn't have a problem getting a good grade. His lectures are almost word for word what's on tests, so pay attention and go. Good luck!",
+      "score": 4,
+      "difficulty": 3,
+      "date": "2024-08-21",
+      "course": "CS350"
+    },
+    {
+      "text": "Lewis is the single most qualified teacher in this department. He only needed a board and markers (a prof. who doesn't depend on slides?). Lewis ensured all concepts and material were covered to only the extent we needed to know, and his explanations were incredibly solid. Can't ask for better. You can easily tell he is PASSIONATE about teaching.",
+      "score": 5,
+      "difficulty": 3,
+      "date": "2023-12-16",
+      "course": "CS240"
+    },
+    {
+      "text": "He didn't post the grades for coding projects 2 and 3 until after classes ended. The grades for coding projects 4 and 5 likely won't be graded until after the final. For the coding projects he often changes the requirements which makes the instructions unclear. I was able to learn most of the content from his homeworks.",
+      "score": 2,
+      "difficulty": 3,
+      "date": "2023-05-05",
+      "course": "CS240"
+    },
+    {
+      "text": "The lectures and homework assignments are very helpful in understanding the material, but the tests and quizzes are very practical, literally \"testing\" your knowledge and not just facts. Programming assignments are the majority of your grades, but you are only left with a bit of information to guide you. Start assignments early if you can, it helps",
+      "score": 4,
+      "difficulty": 5,
+      "date": "2022-12-25",
+      "course": "CS240"
+    },
+    {
+      "text": "Prof Lewis is a great cs professor. He explains the topics very well and is very accessible outside of class. However, the labs are basically uselsess and 40% of your grade is 4 coding projects. His lectures cover basic concepts well but rarely have useful information on implementation. Lewis is a solid professor, but the course isn't an easy one",
+      "score": 4,
+      "difficulty": 4,
+      "date": "2022-12-24",
+      "course": "CS240"
+    },
+    {
+      "text": "Mike Lewis one of the best professors I've had at college. His coding projects are designed in a way that allows students to approach them with creativity. Ensure to start them early or you will NOT have time to finish. Mike's lectures are very engaging and useful as he gives many opportunities to participate and ask questions. Overall great Prof.",
+      "score": 5,
+      "difficulty": 2,
+      "date": "2022-12-17",
+      "course": "CS240"
+    },
+    {
+      "text": "Mike Lewis is a great lecturer; he explains things very clearly giving students an intuition for the why of each concept. For the homework assignments, he gives students lots of freedom in implementing them, fostering creativity and provoking thought and interaction in the class. He is also flexible and nice about deadlines",
+      "score": 5,
+      "difficulty": 3,
+      "date": "2022-12-09",
+      "course": "CS240"
+    },
+    {
+      "text": "Extremely inaccessible outside of class, gave tests and quizzes during the most inconvenient times, expect participation but does not do anything to increase it",
+      "score": 1,
+      "difficulty": 5,
+      "date": "2022-12-05",
+      "course": "CS240"
+    },
+    {
+      "text": "his lectures are really great and you learn a lot in them. but he SO clearly has favorites which makes the class really difficult for those who aren't his preferred students",
+      "score": 5,
+      "difficulty": 3,
+      "date": "2022-12-04",
+      "course": "CS240"
+    },
+    {
+      "text": "Professor Lewis has been the best professor I've had here! His assignments were tough, but incredibly rewarding and helpful for future work. I felt that the quizzes and tests were fair, if you studied enough. He always seems to want the best for his students first, which is clear, given the amount of external resources he provides for extra help.",
+      "score": 5,
+      "difficulty": 4,
+      "date": "2022-11-07",
+      "course": "CS240"
+    },
+    {
+      "text": "Lewis is a very solid educator, he breaks down concepts in intuitive ways and thoroughly explains how each part works, before tying them all back together. Encourages participation from the entire class during lecture, and is generally very easy to access if you have question about class material or assignments. He is all around very approachable.",
+      "score": 5,
+      "difficulty": 3,
+      "date": "2022-07-17",
+      "course": "CS240"
+    },
+    {
+      "text": "Lewis is awesome. You have to pay for ZyBooks which is around $80, but the work you do on it is super easy which makes homeworks a free 100 as long as you just do them. We had 5 coding projects with the last one being a group project - try to get a good group so you don't have to carry.",
+      "score": 5,
+      "difficulty": 3,
+      "date": "2022-06-03",
+      "course": "CS240"
+    },
+    {
+      "text": "Not sure why he is rated so meh on here... The lectures are fantastic. The textbook DOES cost money (ZyBooks) but it is one of the best textbooks you can buy. A solid choice. His programming assignments are HARD. They will take time. If you slack (like me), it will be difficult. I am not in a position to get an A, but that is how the world works!",
+      "score": 5,
+      "difficulty": 4,
+      "date": "2021-10-22",
+      "course": "CS240"
+    },
+    {
+      "text": "Mike is a super nice guy and is very knowledgeable. The 5 projects he gives increase in both time needed to complete and rigor as the semester goes on. Nevertheless, there are a plethora of office hours from both him and the TAs. The quizzes are fairly difficult but he does put a curve on them.",
+      "score": 5,
+      "difficulty": 4,
+      "date": "2021-05-20",
+      "course": "CS240"
+    },
+    {
+      "text": "One of the best professors in the CS dept. Genuinely cares about his students and is really helpful. Take advantage of office hours bc he helps you understand so much. If you put in some effort and ask for help when you need it (trust me, I didn't realize how great he was until late in the sem), you should be able to do really well in his class.",
+      "score": 5,
+      "difficulty": 3,
+      "date": "2020-12-31",
+      "course": "CS240"
+    },
+    {
+      "text": "He was the highlight of this otherwise horrible semester. Adjusts deadlines based on feedback. Always has extra office hours and is very helpful in them. Gives topic lists on quizzes and even free questions. Occasional extra credit. Very friendly when interacting with students. Responsive to jokes and humor. Take any class you can with him.",
+      "score": 5,
+      "difficulty": 3,
+      "date": "2020-12-16",
+      "course": "CS240"
+    },
+    {
+      "text": "Best prof i've ever had. so many office hours, which he is very helpful in, and very accomodating in a difficult semester. the course is hard and quizzes are tough but he throws in some free questions once in a while and the code is not that bad. He is truly very caring about his students and looks out for us personally and academically",
+      "score": 5,
+      "difficulty": 4,
+      "date": "2020-12-05",
+      "course": "CS240"
+    },
+    {
+      "text": "Decent",
+      "score": 2,
+      "difficulty": 3,
+      "date": "2019-10-30",
+      "course": "CS240"
+    },
+    {
+      "text": "He is the best CS professor Binghamton has to offer. You will learn so much from him.",
+      "score": 5,
+      "difficulty": 4,
+      "date": "2019-08-30",
+      "course": "CS350"
+    },
+    {
+      "text": "Not the right scholars class to choose, he gives three large research paper style essays as well as two presentations. 90% of the class was watching other people present, which sounds nice but gets boring very quickly. Also ,there aren't really any analytics in this class, just writing.",
+      "score": 2,
+      "difficulty": 3,
+      "date": "2019-06-28",
+      "course": "SCHL281I"
+    },
+    {
+      "text": "By far worst professor at this university. Makes quizzes 25% of your grade and puts 3 questions on each quiz. Get one wrong? Your quiz average sinks and you do poorly in the class. Makes promises he doesn't follow through with. Quite rude in class to his students to the point of embarrassment. Avoid him at all costs.",
+      "score": 1,
+      "difficulty": 5,
+      "date": "2019-03-27",
+      "course": "CS350"
+    },
+    {
+      "text": "A forward and fair professor. Lots of work, but you have a fair amount of time to do it. TAs are usually great.",
+      "score": 4,
+      "difficulty": 4,
+      "date": "2016-12-18",
+      "course": "CS240"
+    },
+    {
+      "text": "Friendly guy, very unclear grading for assignments though.  Lectures are easy to fall asleep to, but attendance is not mandatory.  Textbook is a publicly available website.",
+      "score": 3,
+      "difficulty": 2,
+      "date": "2016-03-23",
+      "course": "CS350"
+    },
+    {
+      "text": "Quite possibly the easiest CS class i've taken at Bing. Tests are straight outta the book. He usually was unprepared for class but he dropped a full 20% of the total grade(homework) because he never gave us a single HW. I learned a boat load about operating system, and it pulled together a ton of concepts from 320. Overall a very useful class.",
+      "score": 3,
+      "difficulty": 1,
+      "date": "2015-06-10",
+      "course": "CS350"
+    },
+    {
+      "text": "Michael Lewis creates whimsical assignments (which he has never demonstrated knowledge of how to code any of it) and will give you an extra couple of days when he realizes the assignments are extremely difficult.  Also, forces a group project when it's totally unnecessary to. Enjoy trying to understand unclear professors? Take CS240 with him.",
+      "score": 3,
+      "difficulty": 4,
+      "date": "2015-01-02",
+      "course": "CS240"
+    },
+    {
+      "text": "Hardest class I've taken. Programming assignments are most of your grade. Made the TA do all of the work. He's a nice guy but a tough grader. Better than Foreman.",
+      "score": 4,
+      "difficulty": 5,
+      "date": "2014-02-24",
+      "course": "CS350"
+    },
+    {
+      "text": "good teacher for this class but really unreliable. said we would have 2 tests and we haven't had one yet with 5 weeks left. wrote 2 papers and still don't have any grades. class is easy just make sure to participate in discussions.",
+      "score": 3,
+      "difficulty": 2,
+      "date": "2012-03-30",
+      "course": "CS301"
+    },
+    {
+      "text": "Mike is an awesome guy, he makes his class hard but teaches you a lot. The assignments are long but if you stay on top of your a work and go to class majority of the time you should be able to do well.",
+      "score": 5,
+      "difficulty": 4,
+      "date": "2011-12-08",
+      "course": "CS240"
+    },
+    {
+      "text": "good teacher for the most part tests aren't terrible. projects are long and hard labs are easier good news is there are only 3 projects. no final but the final test is during finals week.",
+      "score": 5,
+      "difficulty": 3,
+      "date": "2011-10-14",
+      "course": "CS240"
+    },
+    {
+      "text": "Really good professor. Teaches well, is receptive to questions, is easy going, and is very laid back. Labs are easy. Programs are big and time consuming. Take his class.",
+      "score": 5,
+      "difficulty": 2,
+      "date": "2010-01-25",
+      "course": "CS240"
+    },
+    {
+      "text": "Labs are easy. Exams are long and hard to finish in time, but the material for them is easy (tells you what will be on the exam). Projects take a while, but are not very hard. Homework assignments are easy. Easy A or A- if you study. Very nice guy and always willing to help.",
+      "score": 4,
+      "difficulty": 2,
+      "date": "2009-12-24",
+      "course": "CS240"
+    },
+    {
+      "text": "This was a demanding class, so definitely expect to work a lot if you take it with Mike. Overall, the class was a bit boring but the programming assignments and labs were interesting and really useful. Mike is not the best lecturer, but he is nice and will address all your questions. Take advantage of his office hours if you need help.",
+      "score": 3,
+      "difficulty": 4,
+      "date": "2009-12-21",
+      "course": "CS240"
+    },
+    {
+      "text": "His programming projects were great. Was good in explaining the concepts, he focused on what was required; he tells you what the course is about and will teach things related to that. He didn't go into the details that look fancy but you forget the day after the exam. Xtremly helpful, remembered what I asked him 2 mnths b4 the course.",
+      "score": 4,
+      "difficulty": 3,
+      "date": "2008-07-29",
+      "course": "CS528"
+    },
+    {
+      "text": "Great professor. Very approachable and answers questions with clarity. Class programs were tough but would recommend this class.",
+      "score": 5,
+      "difficulty": 4,
+      "date": "2008-05-23",
+      "course": "CS428"
+    },
+    {
+      "text": "This guy is a hard professor. His programming assignments are way too hard, and his labs are way too easy. Gives more work than any other class. His office hours are useless, just go to the TAs office hours. His lectures are EXTREMELY boring. He is used to teaching grad students and doesn't adjust the difficulty of his classes. Avoid at all costs.",
+      "score": 2,
+      "difficulty": 5,
+      "date": "2008-05-20",
+      "course": "CS240"
+    },
+    {
+      "text": "Very clear in teaching tough concepts. Amazing presentation skills. Tough guy though.",
+      "score": 5,
+      "difficulty": 3,
+      "date": "2006-12-11",
+      "course": "CS552"
+    },
+    {
+      "text": "Great class, great prof, nice guy. \r Tough project though - start early",
+      "score": 5,
+      "difficulty": 4,
+      "date": "2006-01-09",
+      "course": "CS428"
+    },
+    {
+      "text": "Nicest guy in the world, seriously, but boring as ****.  Does little to inspire interest in the topic for those who didn't come in already interested.  Assignments are far too difficult, programming and otherwise, unless you understand the textbook or were born knowing how to write UDP sockets code in C.  Take the class with Abu instead.",
+      "score": 3,
+      "difficulty": 3,
+      "date": "2005-12-09",
+      "course": "CS428"
+    },
+    {
+      "text": "his lectures are really boring, and he explains important concepts that you'll need for the test, the programming assignments are quite hard, if you don't have the nak for programming. the assignments he gives will be on the test. very dedicated teacher though, TA is no help at all",
+      "score": 4,
+      "difficulty": 3,
+      "date": "2005-04-17",
+      "course": "CS350"
+    },
+    {
+      "text": "really helpful guy, material can be pretty boring.  you could tell he wants everyone to do well.",
+      "score": 3,
+      "difficulty": 4,
+      "date": "2004-11-22",
+      "course": "CS350"
+    },
+    {
+      "text": "BORING lectures, easy to fall asleep. However, very helpful, nice guy.",
+      "score": 4,
+      "difficulty": 2,
+      "date": "2004-11-10",
+      "course": "CS350"
+    },
+    {
+      "text": "boring as all hell.  does not relate to the real world much.",
+      "score": 3,
+      "difficulty": 2,
+      "date": "2004-10-21",
+      "course": "CS350"
+    },
+    {
+      "text": "His class was alsmost stupidly easy.  Easy projects and tests - the pace was far too slow for a grad class.  His teaching style involves just reading slides, but his class was well organized.  Very approachable professor, and a nice guy.",
+      "score": 3,
+      "difficulty": 1,
+      "date": "2004-04-26",
+      "course": "CS528"
+    },
+    {
+      "text": "He is one of the great intellectual I have ever seen. His way of teaching makes you think a lot which is always beneficial.",
+      "score": 5,
+      "difficulty": 1,
+      "date": "2003-03-14",
+      "course": "CS654"
+    }
+  ]
+}

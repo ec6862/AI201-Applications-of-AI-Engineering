@@ -1,0 +1,521 @@
+{
+  "professor": "David Garrison",
+  "source": "RateMyProfessors",
+  "url": "https://www.ratemyprofessors.com/professor/556289",
+  "department": "Computer Science",
+  "overall_rating": 3.1,
+  "num_ratings": 73,
+  "reviews": [
+    {
+      "text": "Funny and chill guy, tries to bring humor to the classroom which I appreciate. However, class often ends up boring with a monotonous voice. Sounds like he doesn't wanna be there which is completely understandable.",
+      "score": 4,
+      "difficulty": 3,
+      "date": "2026-01-01",
+      "course": "CS210"
+    },
+    {
+      "text": "Don't recommend. He is very funny as hell I will give him that, but lectures feel so half assed and copy pasted from official docs that it's kinda hard to fully understand a topic. Lectures are also very monotone and boring. The course in general (especially brightspace) was really disorganized. Take another professor if you can, but not terrible.",
+      "score": 2,
+      "difficulty": 3,
+      "date": "2025-05-15",
+      "course": "CS210"
+    },
+    {
+      "text": "glorious teacher, lectures are slightly on the boring side, but a guy who genuinely tries to bring humor to the classroom (though often unreciprocated)",
+      "score": 4,
+      "difficulty": 2,
+      "date": "2025-05-08",
+      "course": "CS210"
+    },
+    {
+      "text": "I had him 2 years ago. You will work hard in this class... but you will laugh and you will learn. He is very accessible outside of class.",
+      "score": 5,
+      "difficulty": 4,
+      "date": "2024-10-30",
+      "course": "373"
+    },
+    {
+      "text": "Something is wrong with this class. As a student with prior knowledge, I even feel challenged trying to decipher Garrison and his projects (average experience may find it very challenging). I don't think he's very good at Java and doesn't like to make his code good or readable. Dispassionate. Is the department trying to weed out people?",
+      "score": 1,
+      "difficulty": 4,
+      "date": "2023-11-10",
+      "course": "CS140"
+    },
+    {
+      "text": "Very passionate about the content, and it shows. The only real criticism I have is the amount of homework and projects given out in a very short span of time, especially near the beginning of the semester. Textbook will be your best friend for this class, and the random tangents he goes on during lecture are good for keeping yourself attentive.",
+      "score": 5,
+      "difficulty": 3,
+      "date": "2023-10-27",
+      "course": "CS373"
+    },
+    {
+      "text": "The material of this class isn't the most intriguing so it's tough to stay interested. Also, the material doesn't really matter for the real world so it's hard to find the motivation to do well. But Garrison is pretty reasonable and makes his class easy to get a B or higher in, but difficult to get an A in.",
+      "score": 4,
+      "difficulty": 4,
+      "date": "2023-08-03",
+      "course": "CS373"
+    },
+    {
+      "text": "Garrison doesn't really know Java well, and he has told us that many times. If it were up to him, he would only teach cs 373. Funny guy though, makes the lectures more enjoyable. Also, he's very kind and will help you with anything. And he gives very large curves on tests. Project instructions are pretty difficult to understand, but he will help.",
+      "score": 3,
+      "difficulty": 3,
+      "date": "2023-05-15",
+      "course": "CS140"
+    },
+    {
+      "text": "Garrison should not be a professor. He's admitted many times that he's extremely lazy and it shows. He grades everything with scripts, which has resulted in many grading errors. His lectures are basically pointless. His notes are atrocious and filled with typos. His instructions for the assignments are amazingly convoluted and confusing. Good luck.",
+      "score": 1,
+      "difficulty": 5,
+      "date": "2023-03-28",
+      "course": "CS140"
+    },
+    {
+      "text": "I don't care what anyone here says. The class is obviously tough, but everything is curved very hard. He is probably the most hilarious professor I've ever had and I'd pay to be in his class again just for the crazy things he says during class. You won't regret going to class.",
+      "score": 5,
+      "difficulty": 4,
+      "date": "2023-02-25",
+      "course": "373"
+    },
+    {
+      "text": "Prof David is very kind + nice! I love his 2nd chance! If u do the hw & projects & practice exams, everything will be fine.",
+      "score": 5,
+      "difficulty": 5,
+      "date": "2023-01-02",
+      "course": "CS373"
+    },
+    {
+      "text": "Garrison is a great person at heart and a really hilarious man. I promise you'll hear him say \"glorious\" in your sleep. However, his class is disorganized and he oversaturates everything-- assignments, notes, etc. WAY too much info. He also reads off slides way too much and doesn't explain much, but is a really cool person.",
+      "score": 3,
+      "difficulty": 4,
+      "date": "2022-12-30",
+      "course": "CS140"
+    },
+    {
+      "text": "Great guy. Lecture material can be a little difficult to follow, though that might be the nature of the subject. The textbook is great (Sipser 2013), and Garrison generally offers very useful advice if you ask. Exams are difficult, but the homework and projects are fair. He treats students like human beings and is funny as hell.",
+      "score": 5,
+      "difficulty": 3,
+      "date": "2022-12-23",
+      "course": "373"
+    },
+    {
+      "text": "Dave is not a good a lecturer; he doesn't explain things well. For labs and homeworks he gives lots of instructions and pseudocode, so implementation is not difficult",
+      "score": 3,
+      "difficulty": 3,
+      "date": "2022-12-09",
+      "course": "CS140"
+    },
+    {
+      "text": "Where to even start...\n\nWord vomits onto powerpoints and calls them instructions. Half the assignments are figuring out what the hell he asked you.\n\nTalks nonsense, and dosen't teach you anything Google can't.\n\nSwitched the final from online to in person, and announced it on thanksgiving day.\n\nI wish 140 was taught by anybody else.",
+      "score": 1,
+      "difficulty": 5,
+      "date": "2022-12-09",
+      "course": "CS140"
+    },
+    {
+      "text": "He is the most fun CS professor at this university, workload is massive, but if you are paying attention in class and dont fall behind on the assignments I think its an extremely fair course for being 300 level. In my experience if you are stuck on a hw or small project you can email him and he will offer help. Funniest man at Bing.",
+      "score": 5,
+      "difficulty": 5,
+      "date": "2022-12-07",
+      "course": "CS373"
+    },
+    {
+      "text": "i love this man. he is one of the most understanding professors i have ever had while at bing and honestly if you pay attention during lecture (ik it can be hard sometimes to follow) and study, you'll do great. also go to SI if ur confused.",
+      "score": 5,
+      "difficulty": 3,
+      "date": "2022-12-04",
+      "course": "CS373"
+    },
+    {
+      "text": "This class is insufferable. Garrison is funny, but his teaching skills are poor. Each lecture is a speed run of incredibly difficult proofs. This course makes you feel like you are fighting for your life.",
+      "score": 1,
+      "difficulty": 5,
+      "date": "2022-09-17",
+      "course": "CS373"
+    },
+    {
+      "text": "This class takes a bit of getting used to. Make sure your programming assignments are done well or he'll take off points. You can redo all of them for most of the credit back so as long as you don't fall super behind you should be fine. Tests are online but are kind of hard.",
+      "score": 4,
+      "difficulty": 4,
+      "date": "2022-06-05",
+      "course": "CS140"
+    },
+    {
+      "text": "This class gave me whiplash, coming from Prof. Madden's masterfully articulated CS 120. Garrison doesn't feel that intimately familiar with this class, and his lectures have a lot of \"the Java documentation says X\" or \"Prof. Lander told me Y\". The 400-level concepts present in this course were digestible, more so than last semester it seems.",
+      "score": 2,
+      "difficulty": 2,
+      "date": "2022-06-02",
+      "course": "CS140"
+    },
+    {
+      "text": "For CS 373, he is great. The lecture material is a bit dry, but he does his best to keep us entertained. He always answers questions and sometimes goes over homework or quiz problems in advance. Homework is weekly, but if you do it honestly instead of copying solutions, you'll be more than prepared for the exams. You will exit a better programmer.",
+      "score": 5,
+      "difficulty": 3,
+      "date": "2022-05-25",
+      "course": "CS373"
+    },
+    {
+      "text": "Garrison is a decent professor and funny af, but needs to iron out his approach to the class. The beginning of the class was far too difficult for the average student but got better as time went on. Lectures are boing and hard to pay attention to, but I personally believe the hard difficulty of 140 has helped me grow and prepare for future classes.",
+      "score": 4,
+      "difficulty": 3,
+      "date": "2022-05-22",
+      "course": "CS140"
+    },
+    {
+      "text": "Look this guy is the same in 140 as he is in 373, just doesn&#39;t teach and just reads off slides in class. I raise my hand and talk to him after class, and he just tells me to email him because he doesn&#39;t want to take 2 seconds after class to talk. \n\nHow he makes the classes feel:\nCS 140 = 401\nCS 373 = 450",
+      "score": 1,
+      "difficulty": 5,
+      "date": "2022-03-05",
+      "course": "373"
+    },
+    {
+      "text": "He is a lazy professor that grade all work by scripts he&#39;s wrote, without taking the time to actually look if got a minor thing wrong. I messed up for me causing everything to be off by 1, this doesn&#39;t deserve a 10%. On top of that, it is mainly because everything just gets dumped into a PDF and handed to us, with horrible explanations.",
+      "score": 1,
+      "difficulty": 5,
+      "date": "2022-03-05",
+      "course": "CS140"
+    },
+    {
+      "text": "Look it&#39;s great to be teaching some advanced stuff in a 140 class, but it can&#39;t be stuff like binary recursion and graph shortest paths. This guy needs to understand we know basic programming, and are not experts. People who say you should be happy that he&#39;s teaching this stuff are completely wrong. This feels like a 300+ level class.",
+      "score": 1,
+      "difficulty": 5,
+      "date": "2022-03-05",
+      "course": "CS140"
+    },
+    {
+      "text": "I&#39;ll support the few reviews today. The guy expects us to know Java like an expert, and then also expects his students to come into this class knowing Discrete Math, Linear Algebra, and Number Systems. WE ARE FRESHMAN IN CALCULUS; how possibly can we be expected already to know how a graph works without these math classes. Ridiculous.",
+      "score": 1,
+      "difficulty": 5,
+      "date": "2022-03-05",
+      "course": "CS140"
+    },
+    {
+      "text": "I&#39;m only half done with this class and already can give a review, which is a problem. Programing assignments are literary like playing video games against pro players. This guy just reads notes in class, and then randomly goes on tangents about Dijkstra&#39;s algorithm and how to code it, IN A 100 LEVEL CLASS!!",
+      "score": 1,
+      "difficulty": 5,
+      "date": "2022-03-05",
+      "course": "CS140"
+    },
+    {
+      "text": "This guy gives assignments over programing things not even mentioned or in the notes. He is always saying he just learned something yesterday from the other professor. In class he just reads over the notes he posted online. This guy shouldn&#39;t be teaching.",
+      "score": 1,
+      "difficulty": 5,
+      "date": "2022-03-05",
+      "course": "CS140"
+    },
+    {
+      "text": "When you&#39;re confused as hell in class and want to raise your hand to ask a question but you don&#39;t even know what you don&#39;t know, then Garrison goes: got it? Good. And writes the next proof. Fun times.",
+      "score": 3,
+      "difficulty": 5,
+      "date": "2022-03-04",
+      "course": "CS373"
+    },
+    {
+      "text": "Garrison is a great professor and probably one of the best I've had at this university. He is an entertaining professor, gives good assignments, and although his notes can be messy, if you follow along you'll certainly get the material. IMO, 373 is some of the hardest material in CS, and if it wasn't taught by Garrison, it would be so much worse.",
+      "score": 5,
+      "difficulty": 3,
+      "date": "2022-02-14",
+      "course": "CS373"
+    },
+    {
+      "text": "This was his first year teaching 140. He usually teaches higher level courses, so some of the material was a bit too advanced for a 100 course at first. However he took note of this from student and TA feedback and made adjustments to future assignments. Good personality and helpful during office hours.",
+      "score": 3,
+      "difficulty": 3,
+      "date": "2022-02-10",
+      "course": "CS140"
+    },
+    {
+      "text": "Just wanted to point out that before teaching CS140 Garrison's rating was a 4.1. If anyone dropped 140 because he taught more advanced data structures, then he did you a favor since you aren't cut out for CS. Being unprepared for class is one thing, but as a teacher he is top notch. I'd much prefer him over someone who just mumbles through slides.",
+      "score": 4,
+      "difficulty": 4,
+      "date": "2022-01-21",
+      "course": "CS373"
+    },
+    {
+      "text": "I never cared enough to leave a review for a prof before, but Garrison is the exception. Horrendous at detailing his requirements for projects/hws (no rubric, just random pdfs that tell you what he wants), which caused me to get multiple zeros for some assignments. If you don't already know Java, you're screwed because he can't teach for his life.",
+      "score": 1,
+      "difficulty": 1,
+      "date": "2021-12-22",
+      "course": "CS140"
+    },
+    {
+      "text": "I had to drop the class. I came into this class with extensive Java knowledge already. The class should have been about 75% review for me. Instead, he taught us 400 level material that was impossible to learn. The class caused me so much anxiety that I had to drop. 50% of the original class dropped before I did. Please avoid if you can.",
+      "score": 2,
+      "difficulty": 5,
+      "date": "2021-12-17",
+      "course": "CS140"
+    },
+    {
+      "text": "At the beginning garrison didnt really know how to accommodate for a level 100 CS course. Towards the end however he started to get a better idea about the class. Hes somewhat disorganized, and his lecture notes are pretty atrocious, but overall hes a decent dude. Also his deadlines are pretty accommodating.",
+      "score": 3,
+      "difficulty": 4,
+      "date": "2021-12-17",
+      "course": "CS140"
+    },
+    {
+      "text": "I do not know why he thinks this is a 400 level course. Makes notes morning of and is impossible to follow. Puts random stuff and slides and expects students to comprehend what he is saying. Should not be teaching this course. Needs to realize this is a intro course.",
+      "score": 1,
+      "difficulty": 4,
+      "date": "2021-12-13",
+      "course": "CS140"
+    },
+    {
+      "text": "Prof Garrison gave me a roller coaster of emotions throughout this semester. It was his first time teaching an intro course so the difficulty and organization of material was chaotic. However nearing the end of the semester I have to admit Garrison is a very fair Prof and has a humorous attitude in class. He is not perfect but he is not terrible.",
+      "score": 4,
+      "difficulty": 4,
+      "date": "2021-12-02",
+      "course": "CS140"
+    },
+    {
+      "text": "He makes this class feel like a 400 level course. Its easy to pass but at the cost of your sanity.",
+      "score": 1,
+      "difficulty": 5,
+      "date": "2021-11-12",
+      "course": "CS140"
+    },
+    {
+      "text": "Garrison teaches extremely fast. You can pass this class by reading on your own as he posts his lecture notes. He started teaching CS140 this semester, and although I have heard he is insane in that class, I am certain students will be way more prepared than we were after CS140.",
+      "score": 5,
+      "difficulty": 5,
+      "date": "2021-11-05",
+      "course": "CS373"
+    },
+    {
+      "text": "I wish I didn't have to take this class for my major. It's obvious he knows what he's talking about, but it's equally obviously that he was not built to be a teacher. This feels like an 8 credit course.",
+      "score": 1,
+      "difficulty": 5,
+      "date": "2021-10-25",
+      "course": "CS373"
+    },
+    {
+      "text": "Lectures are way too fast-paced and zero content is explained. It is practically a regurgitation of the textbook material. He does have a good sense of humor and is clearly a nice guy -- but he really is not a good teacher. You would probably be better off skipping the lectures and studying material on your own (this is not advice!)",
+      "score": 2,
+      "difficulty": 4,
+      "date": "2021-10-22",
+      "course": "CS373"
+    },
+    {
+      "text": "Rambles during class and is absolutely hopeless when it comes teaching material. Even his lecture notes look like they were written up the night before. And more of the work for assignments are figuring and interpreting his horrible instructions and what he actually wants you to do rather than actually doing the work. Work itself is not that bad.",
+      "score": 1,
+      "difficulty": 3,
+      "date": "2021-10-11",
+      "course": "CS140"
+    },
+    {
+      "text": "This class has been a nightmare, the lectures are scattered and I have no idea what I am supposed to be learning right now. The programming assignments are incredibly confusing, I don't even know where to start with them. He should not be teaching a 100 level course. My GPA is gonna tank after this course :///",
+      "score": 1,
+      "difficulty": 5,
+      "date": "2021-09-27",
+      "course": "CS140"
+    },
+    {
+      "text": "Garrison is hilarious. Half the time he doesn't know what hes talking about and the other half he is constantly breaking chalk using an ungodly amount of force on the poor chalk board. It is very interesting to see him perform motor actions in class. The assignments are all on veteran mode. I don't understand his expectations.",
+      "score": 2,
+      "difficulty": 5,
+      "date": "2021-09-23",
+      "course": "CS140"
+    },
+    {
+      "text": "what is this guy thinking",
+      "score": 1,
+      "difficulty": 5,
+      "date": "2021-09-23",
+      "course": "CS140"
+    },
+    {
+      "text": "I saw two other reviews about how horrible he is. They are accurate. Esp the part about how he says he doesn't want to insult us with easy programming assignments, so he asks us to program nasa's moon landing. He's always saying he just learned to do ___ a couple days ago. Very disappointed in the quality of education his class provides..",
+      "score": 1,
+      "difficulty": 1,
+      "date": "2021-09-18",
+      "course": "CS140"
+    },
+    {
+      "text": "Expects his students to magically know stuff that he has taught us. Gives assignments far out of our skill range. Says he doesn't want to insult us with easy programming assignments, so he asks us to program nasa's moon landing.",
+      "score": 1,
+      "difficulty": 5,
+      "date": "2021-09-02",
+      "course": "CS140"
+    },
+    {
+      "text": "Totally scattered and all over the place. Only one week in and there's already no structure to the course, he's making slides the day before class, and just improvising on the spot. And he isn't afraid to let you know that he's just as lost as you. Bad code practices are taught too.",
+      "score": 1,
+      "difficulty": 3,
+      "date": "2021-09-01",
+      "course": "CS140"
+    },
+    {
+      "text": "Professor Garrison is an amazing professor. His lectures were easy to follow along (as long as the camera worked) and all assignments were fair. Projects helped us to understand concepts and we could always prepare well for tests. We could tell he cared about us. Definitely take him if you can.",
+      "score": 5,
+      "difficulty": 3,
+      "date": "2021-01-19",
+      "course": "CS373"
+    },
+    {
+      "text": "I think this class made me depressed. Garrison seems like a cool dude though.",
+      "score": 3,
+      "difficulty": 5,
+      "date": "2020-12-12",
+      "course": "CS373"
+    },
+    {
+      "text": "Beware of difficult spike in homework and quizzes.",
+      "score": 4,
+      "difficulty": 4,
+      "date": "2020-10-23",
+      "course": "CS373"
+    },
+    {
+      "text": "One of the hardest classes I have taken. A very you know it or you don't class. You need to attend almost every class. Theory heavy. Lectures are very in depth.",
+      "score": 4,
+      "difficulty": 5,
+      "date": "2020-09-28",
+      "course": "CS373"
+    },
+    {
+      "text": "Worthless lectures where he spends half the time muttering on about being &quot;crazy&quot; and the other half writing chickenscratch with 0 actual explanations. He teaches like he's talking to himself. His assignments are never-ending and don't test knowledge but are meant to waste time and punish. Tests are edgecases meant to fail 90% of the class.",
+      "score": 1,
+      "difficulty": 4,
+      "date": "2020-04-16",
+      "course": "CS373"
+    },
+    {
+      "text": "Great class. Great professor.",
+      "score": 5,
+      "difficulty": 3,
+      "date": "2017-12-04",
+      "course": "CS373"
+    },
+    {
+      "text": "Talks fast but you'll get used to it. Dark, dry humor. Quite understanding as he's willing to make this class as unpainful as possible.  HWs are quite long. Some programming assignments are long. Tests are longer. Many people could not finish the first test, but he curves quite generously.",
+      "score": 4,
+      "difficulty": 3,
+      "date": "2016-08-08",
+      "course": "CS373"
+    },
+    {
+      "text": "He keeps saying \"in my very small mind\" but if his mind is small, then mine is the size of a grain of sand. Sarcastic, dry humor is entertaining in an otherwise boring subject.   Extremely receptive to questions as long as you ask them and don't keep quiet. His office hours help a lot if you have trouble understanding material. Read the textbook.",
+      "score": 3,
+      "difficulty": 3,
+      "date": "2016-05-15",
+      "course": "CS373"
+    },
+    {
+      "text": "Automata Theory is not the most interesting subject, but Garrison definitely tries his best to make the class fun. Get ready for some dark humor and sarcastic remarks! They're glorious! He might also speak a bit fast, but as long as you do the assignments & homeworks and pay attention in class, you should be able to keep up.",
+      "score": 4,
+      "difficulty": 3,
+      "date": "2016-04-27",
+      "course": "CS373"
+    },
+    {
+      "text": "Little crazy. Kinda funny but in an awkward way usually. Lots of work, people will google stuff but you don't learn anything and you still have to take the tests",
+      "score": 4,
+      "difficulty": 4,
+      "date": "2016-03-10",
+      "course": "CS373"
+    },
+    {
+      "text": "Robotics is way better than automata.  If you can keep yourself awake from 6-9 you are good. It took a few extra days to finish all the assignments but the works is easy, and if you do it you get an A.  Hes pretty funny sometimes. Be prepared for screeching blackboards and my favorite quote \"its like de-senting a skunk why would you want to do it\"",
+      "score": 5,
+      "difficulty": 2,
+      "date": "2015-05-18",
+      "course": "CS424"
+    },
+    {
+      "text": "Super easy grader.  Lecture is 90% useless.  Do all the assignments and you can't fail.",
+      "score": 2,
+      "difficulty": 2,
+      "date": "2014-11-05",
+      "course": "373"
+    },
+    {
+      "text": "Garrison is nuts. He's got a fun personality if you pay attention and go to class. Speaking of which, go to class. The homework can be tough, but it helps you prepare for the tests and quizzes. The projects are fun, and he's more than willing to help you out.",
+      "score": 4,
+      "difficulty": 2,
+      "date": "2014-07-19",
+      "course": "CS373"
+    },
+    {
+      "text": "Professor comes in with large coffee cup, is a speed-talker, fills up the room-width blackboard several times in 1 class, you can't pay attention to what he's saying you're writing notes so fast. Furiously scribbled notes on blackboard 2 days before final and told us that plus a few extra chapters he didn't teach were going to be on the final.",
+      "score": 2,
+      "difficulty": 5,
+      "date": "2014-01-20",
+      "course": "CS373"
+    },
+    {
+      "text": "Tough subject but great teacher. Tries to make the class more interesting. Homework and projects not bad, homework is a little time consuming. Tests are rough but there's only two of them.",
+      "score": 4,
+      "difficulty": 3,
+      "date": "2013-05-09",
+      "course": "CS373"
+    },
+    {
+      "text": "He's a very good professor/person, it's just the material he teaches is not my cup of tea. If I could nitpick I would say that he could make the material less mathy and more relatable.",
+      "score": 4,
+      "difficulty": 3,
+      "date": "2013-01-04",
+      "course": "CS373"
+    },
+    {
+      "text": "Very nice guy and excellent teacher, combined with a terribly boring topic. Garrison may talk too fast for some people, but if you have trouble there are always office hours. Of course, maybe you just won't care because the topic is so boring.",
+      "score": 5,
+      "difficulty": 3,
+      "date": "2012-05-12",
+      "course": "CS373"
+    },
+    {
+      "text": "Very smart guy and makes the class somewhat possible to understand and complete. It is however VERY hard to get an A as you will need a 94+. He does curve a lot but usually only 1 person in the entire class gets an A.",
+      "score": 5,
+      "difficulty": 2,
+      "date": "2011-06-01",
+      "course": "CS373"
+    },
+    {
+      "text": "Very good teacher. I didn't really think the subject matter was interesting at the start, but he was good enough that he made it interesting.",
+      "score": 5,
+      "difficulty": 2,
+      "date": "2010-10-09",
+      "course": "CS373"
+    },
+    {
+      "text": "This class is really hard but Garrison makes it somewhat easier. He was funny in his own way and made the class fun to attend. Sometimes he lectures way too fast, it'll be hard to keep up with him. TIP: Attempt the homeworks the weekend before classes so you actually have a clue what he's talking about!",
+      "score": 3,
+      "difficulty": 4,
+      "date": "2009-05-14",
+      "course": "CS373"
+    },
+    {
+      "text": "Garrison is just glorious!",
+      "score": 5,
+      "difficulty": 1,
+      "date": "2009-03-22",
+      "course": "CS373"
+    },
+    {
+      "text": "This class has some quite boring material. Thanks to Prof Garrison you have a 90% less chance of falling asleep and you may actually enjoy the class.",
+      "score": 4,
+      "difficulty": 3,
+      "date": "2008-01-16",
+      "course": "CS373"
+    },
+    {
+      "text": "D.J. Garrison makes what could be an impossible class very manageable and interesting.  Quizzes and tests are absolutely fair.  His lectures go WAY too fast and often can't explain things properly...you'll find yourself utterly baffled, but you'll be fine if you do the work.  He's GLORIOUSly WOOHOO and makes Automata class decidably fun to attend!",
+      "score": 4,
+      "difficulty": 2,
+      "date": "2006-12-16",
+      "course": "CS373"
+    },
+    {
+      "text": "good teacher, humble and knows his stuff- something u dont see too often in cs majors/faculty.",
+      "score": 4,
+      "difficulty": 2,
+      "date": "2005-04-11",
+      "course": "CS333"
+    },
+    {
+      "text": "He's a cool teacher... Very flexible on everything from labs to homeworks... Just talk to him of why you're late and he is understanding professor... His test is not tricky, very straightforward and sometime have multiple choice... But sometime when he's explaining, he's not too clear so read ahead!",
+      "score": 4,
+      "difficulty": 1,
+      "date": "2005-02-03",
+      "course": "CS333"
+    }
+  ]
+}

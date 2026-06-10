@@ -1,0 +1,458 @@
+{
+  "professor": "Patrick Madden",
+  "source": "RateMyProfessors",
+  "url": "https://www.ratemyprofessors.com/professor/140813",
+  "department": "Computer Science",
+  "overall_rating": 4.2,
+  "num_ratings": 64,
+  "reviews": [
+    {
+      "text": "If you have the option to take a class with him, take it. He grades easily, and there are no surprises on tests and assignments.",
+      "score": 5,
+      "difficulty": 1,
+      "date": "2024-11-14",
+      "course": "CS441"
+    },
+    {
+      "text": "Professor Madden sets the standard! His lectures are clear, easy to follow, and all recorded for your reference. His tests are very fair, and if you pay attention in class and use the study guide, you'll be set up for success. He genuinely wants his students to succeed!",
+      "score": 5,
+      "difficulty": 3,
+      "date": "2024-10-29",
+      "course": "CS375"
+    },
+    {
+      "text": "The exams are pretty hard and you aren't exactly prepared well for them. He is a fun guy, but he really just reads the slides. To be fair, the course is basically EE with minimal C coding, so it's already very hard to grasp. Best advice is to earn most points from homework and lab which are relatively mediocre, and try your best on exams.",
+      "score": 4,
+      "difficulty": 4,
+      "date": "2024-01-17",
+      "course": "CS120"
+    },
+    {
+      "text": "Overall great professor. Talked with me when I needed help. Had a great sense of humor. Great teacher of relatively complex ideas.",
+      "score": 5,
+      "difficulty": 2,
+      "date": "2023-05-24",
+      "course": "CS120"
+    },
+    {
+      "text": "Madden is great, but not amazing. He explains things very well for the most part, and is super caring and helpful. He really wants his students to succeed. The reason I give him a 4/5 is because he spends too much time on easy topics, and too little time on difficult topics. Kinda strange. Overall, I definitely recommend him.",
+      "score": 4,
+      "difficulty": 2,
+      "date": "2023-05-15",
+      "course": "CS120"
+    },
+    {
+      "text": "Madden is a cool person, but not a very good instructor. In all fairness this was his first time teaching 320, but it consistently felt like he was explaining topics to us he had learned only a few days ago. Also just straight up didn't tell us how page tables worked, everyone in the class either knew from 350 or learned online. Curved final grades",
+      "score": 2,
+      "difficulty": 3,
+      "date": "2022-07-17",
+      "course": "CS320"
+    },
+    {
+      "text": "Madden does a great job with this course. It's clear that he's familiar with the content and the pitfalls students encounter, and enjoys what he does. The course itself has difficult material, but the assignments and labs walk you through it gently. Unlike the older ratings, we did not have pop quizzes.",
+      "score": 5,
+      "difficulty": 2,
+      "date": "2022-01-14",
+      "course": "CS120"
+    },
+    {
+      "text": "Prof Madden clearly knows his material, and will go thru plenty of examples in class. Overall however, he's not very engaging, and the lectures can get boring quickly. He never really answered any of my emails, and wasn't in office hours a few times, but I just visited him after class. The binary is easy. The mips is not.",
+      "score": 3,
+      "difficulty": 3,
+      "date": "2021-12-28",
+      "course": "CS120"
+    },
+    {
+      "text": "Very clear explanations and was a wholesome guy. Interacted with the class on things besides just the class topics. He's a busy guy so he doesn't respond to emails immediately but he gets back to you within a day. If you pay attention to every class and do the labs and homeworks, you will do very well on every exam.",
+      "score": 5,
+      "difficulty": 3,
+      "date": "2021-02-19",
+      "course": "CS120"
+    },
+    {
+      "text": "He's a great professor, just might not be able to respond to your emails quickly since he has many things going on. But he'll try his best to help you out. TA's were very helpful outside of class.",
+      "score": 5,
+      "difficulty": 3,
+      "date": "2021-01-10",
+      "course": "CS120"
+    },
+    {
+      "text": "Makes a lot of jokes in lectures and quizzes are just an attendance check. Class was interesting and well taught. He gave useful examples, but sometimes it felt like he just read from the textbook slides. He admitted 120 is supposed to be a weed-out class, but instead of making it difficult, there were just brutal letter grade cutoffs.",
+      "score": 4,
+      "difficulty": 3,
+      "date": "2020-05-19",
+      "course": "CS120"
+    },
+    {
+      "text": "Madden is a great guy and will explain topics until you understand. Tells jokes so bad that they're funny. Gives study guides that are exactly like the tests, and lectures are important. Only downside is lab ta's aren't helpful and expect you to know everything.",
+      "score": 4,
+      "difficulty": 3,
+      "date": "2019-01-22",
+      "course": "CS120"
+    },
+    {
+      "text": "Quizzes are usually announced, but some aren't. Lectures are very helpful in understanding the material. A lot of content needs to be learned and practiced on your own. Tests are usually replicas of the quizzes that serve as practice tests. If he gives you a key its an easy pass.",
+      "score": 3,
+      "difficulty": 4,
+      "date": "2019-01-12",
+      "course": "CS120"
+    },
+    {
+      "text": "Professor Madden was an amazing lecturer who always had some fun method of getting the students' attention. The quizzes were very useful and labs were never too tough, but could take some time. The only downside I can see is that he is an extremely tough grader and will take off large amounts of points for small mistakes.",
+      "score": 5,
+      "difficulty": 3,
+      "date": "2018-12-18",
+      "course": "CS120"
+    },
+    {
+      "text": "First test easy, 2nd test study alot. Overall Madden was a great teacher.",
+      "score": 5,
+      "difficulty": 3,
+      "date": "2018-12-10",
+      "course": "120A0"
+    },
+    {
+      "text": "very nice guy, highly rekomend",
+      "score": 5,
+      "difficulty": 3,
+      "date": "2018-08-31",
+      "course": "120A0"
+    },
+    {
+      "text": "He really gives no guidance and even if you get lost he is no help. If you don't have a CS background, he won't really help catch you up to speed, so be prepared to work hard.",
+      "score": 2,
+      "difficulty": 4,
+      "date": "2018-02-25",
+      "course": "CS120"
+    },
+    {
+      "text": "Lectures are nearly non-existent, he mostly just shows up to answer questions. Very project-heavy and open-ended class. For the most part you get to use any engine, framework, etc. to make whatever cool games you want for Android or iOS. Largely graded on effort. Most fun I've had in a class!",
+      "score": 5,
+      "difficulty": 2,
+      "date": "2017-05-11",
+      "course": "CS441"
+    },
+    {
+      "text": "Gives no partial credit for tests and has few graded assignments.",
+      "score": 3,
+      "difficulty": 5,
+      "date": "2016-11-28",
+      "course": "CS120"
+    },
+    {
+      "text": "tough grader",
+      "score": 2,
+      "difficulty": 4,
+      "date": "2016-03-26",
+      "course": "CS120"
+    },
+    {
+      "text": "Helpfull, Inspirational but very hard to get good grade in exams.",
+      "score": 5,
+      "difficulty": 1,
+      "date": "2015-12-30",
+      "course": "CS120"
+    },
+    {
+      "text": "exams are easy. but he cuts lots of point!!",
+      "score": 5,
+      "difficulty": 2,
+      "date": "2015-12-30",
+      "course": "CS120"
+    },
+    {
+      "text": "He's a great, funny person. He will make sure you learn, if you want to learn. Will go over things as many times as you want. He gives out quizzes to get attendance sometimes. The only down side is his grading is unfair and very tough. Watch out for every word you write on his exams. If you study just a little bit, easiest class ever! Thumbs up.",
+      "score": 5,
+      "difficulty": 2,
+      "date": "2015-12-17",
+      "course": "CS120"
+    },
+    {
+      "text": "Very helpful in class. If you showed up and he likes you, you'll have no problems passing. If you don't study at all, you won't have a chance at passing as the material, while not hard, is time consuming and can get confusing. He's very good at what he does. Oh, and Emacs  No",
+      "score": 3,
+      "difficulty": 2,
+      "date": "2015-12-15",
+      "course": "CS120"
+    },
+    {
+      "text": "Thoughest grader ever. He will give you 0 points on a 15 point question if you write one letter wrong.",
+      "score": 5,
+      "difficulty": 5,
+      "date": "2015-12-09",
+      "course": "CS120"
+    },
+    {
+      "text": "Favorite class of the semester",
+      "score": 4,
+      "difficulty": 3,
+      "date": "2015-11-22",
+      "course": "CS120"
+    },
+    {
+      "text": "Great professor. Very quick on his feet to answer your questions. He's not a master of classroom discipline, however. We had one girl that spoke CONSTANTLY out of turn, and he did nothing to correct the problem.",
+      "score": 5,
+      "difficulty": 3,
+      "date": "2015-01-17",
+      "course": "CS120"
+    },
+    {
+      "text": "Easy lectures & exams",
+      "score": 5,
+      "difficulty": 1,
+      "date": "2015-01-03",
+      "course": "CS12O"
+    },
+    {
+      "text": "he is so smugg it is painful to listen to him",
+      "score": 1,
+      "difficulty": 4,
+      "date": "2014-11-10",
+      "course": "CS575"
+    },
+    {
+      "text": "His class was one of those classes thats so easy its boring. In a way that makes this class harder because its a struggle to pay attention.",
+      "score": 5,
+      "difficulty": 2,
+      "date": "2014-01-30",
+      "course": "CS120"
+    },
+    {
+      "text": "Has a ton of experience, lame sense of humor, explains things really well and moves pretty slow (sometimes too slow)",
+      "score": 5,
+      "difficulty": 2,
+      "date": "2013-12-31",
+      "course": "120"
+    },
+    {
+      "text": "Not that great at explaining the topic. It's hard to focus in his class as well. However, he tells you pretty much exactly what's on the exams which are very easy. No homework, 1 quiz, 3 tests. Labs can be kind of dumb but it's where you learn a lot if you get through them.",
+      "score": 2,
+      "difficulty": 1,
+      "date": "2013-12-12",
+      "course": "CS120"
+    },
+    {
+      "text": "Make sure you go to his class. It would be a smart idea to make a word document writing down all of the test questions he literally gives away during his lecture. STUDY a lot for exam 2. Make sure you really understand whats going on in the labs and you will probably be fine. Oh yeah he literally puts questions on the test about Charlie the unicorn",
+      "score": 3,
+      "difficulty": 2,
+      "date": "2013-11-19",
+      "course": "CS120"
+    },
+    {
+      "text": "Madden cares about detail and implementation, and doesn't care at all about theory or understanding.  It makes his classes relatively easy, but also not very valuable.",
+      "score": 3,
+      "difficulty": 1,
+      "date": "2013-08-23",
+      "course": "CS575"
+    },
+    {
+      "text": "Great teacher, very willing to go over ANYTHING you ask in class, good sense of humor and very laid back. So far my favorite class I've taken, very easy too.",
+      "score": 5,
+      "difficulty": 1,
+      "date": "2013-04-17",
+      "course": "CS120"
+    },
+    {
+      "text": "Great teacher, will ask many times if you need him to go over anything. Loves to rant about Java, loves talking about C. He's a great guy, helpful, and generally looks out for you. That being said, tests are straightforward. STUDY FOR EXAM 2 - regardless of how well you do on exam 1. Exam 2 is much trickier than you expect it to be. Final is cake.",
+      "score": 5,
+      "difficulty": 2,
+      "date": "2013-03-19",
+      "course": "CS120"
+    },
+    {
+      "text": "Fantastic teacher! He will make even the most difficult of topics seem simple! You have to make sure you're understanding each lecture or you will fall behind but he is super helpful and has a great sense of humor! I loved the class!",
+      "score": 5,
+      "difficulty": 2,
+      "date": "2013-02-14",
+      "course": "120A0"
+    },
+    {
+      "text": "Go TO CLASS. he gives out answers for exams. His second exam this year was horrible. With an average in the 50's and NO curve. Most students lost 10-15 points off their final cs grade. THAT IS RIDICULOUS.",
+      "score": 2,
+      "difficulty": 3,
+      "date": "2013-01-03",
+      "course": "CS120"
+    },
+    {
+      "text": "Excellent teaching style. Clear, intelligent, competent, helpful. Enjoyable class. Really likes Apple/Macs.",
+      "score": 5,
+      "difficulty": 3,
+      "date": "2012-05-10",
+      "course": "CS120"
+    },
+    {
+      "text": "Material covered in the class is relatively easy and he is extremely helpful if you have any questions.  He takes attendance everyday.  Only downside is that there are only 2 tests and a final in the class and he hardly ever gives partial credit.  With not many questions on the test if you get one or two wrong, your grade will drop substantially.",
+      "score": 5,
+      "difficulty": 2,
+      "date": "2011-05-18",
+      "course": "CS120"
+    },
+    {
+      "text": "Great teacher though he will keep moving if no one raises their hand to ask questions. Don't be afraid to ask a question on something you don't understand. He is more than willing to slow down and make sure everyone understands. Good class, not too much work, book is helpful.",
+      "score": 5,
+      "difficulty": 2,
+      "date": "2011-04-06",
+      "course": "CS120"
+    },
+    {
+      "text": "Fantastic guy with a great sense of humor. Incredibly bright - I wish he'd teach upper level courses more, as he's fascinating to listen to when he touches on his topics of interest.",
+      "score": 5,
+      "difficulty": 1,
+      "date": "2011-03-29",
+      "course": "CS120"
+    },
+    {
+      "text": "I think he may have very well worked for Valve in the late 90's due to his uncanny resemblance of Gordon Freeman. This guy pwns. I learned the basics of how computers work. He knows his stuff and wants the students to learn too. He has a personality and I heard he has a hot wife. But thats neither here nor there. He's real nice and willing to help.",
+      "score": 5,
+      "difficulty": 3,
+      "date": "2010-12-23",
+      "course": "CS210"
+    },
+    {
+      "text": "HAI CAN HAS STDIO&#63; VISIBLE &quot;best professor I've had. He is very interesting. He's really cool. Ask him about Java or Microsoft(You won't regret it.) Workload is low in CS 210. I would recommend taking any course he teaches, because it just might be the best course ever.&quot; KTHXBYE -End",
+      "score": 5,
+      "difficulty": 1,
+      "date": "2009-12-03",
+      "course": "CS210"
+    },
+    {
+      "text": "he is the geekest professor i ve ever had :D his course was really fun and helpful.",
+      "score": 5,
+      "difficulty": 1,
+      "date": "2008-12-21",
+      "course": "CS210"
+    },
+    {
+      "text": "Great professor, always made sure you were prepped for the tests, always there to help if you need it. Easy-going and funny, showed us wii-mote hacks in class. Take a class with him and you won't be disappointed!",
+      "score": 5,
+      "difficulty": 2,
+      "date": "2008-11-06",
+      "course": "CS210"
+    },
+    {
+      "text": "Spectacular Teacher. Makes sure you understand the concepts. Gives reviews for exams. Easy class if you put some effort into IT. AWESOME GUY",
+      "score": 5,
+      "difficulty": 1,
+      "date": "2008-05-12",
+      "course": "CS210"
+    },
+    {
+      "text": "Stinkingly resembles Gordon Freeman from Half-Life series. Seriously though, excellent professor, cares abouts students, and always willing to help via e-mail or office hours.",
+      "score": 5,
+      "difficulty": 1,
+      "date": "2007-10-28",
+      "course": "CS211"
+    },
+    {
+      "text": "Madden's an awesome professor, real easy going guy. He explains things very clearly and is more than willing to further explain something if someone doesn't understand it. He makes up prep questions prior to the exams, some of which will be found on the exam itself word for word.",
+      "score": 4,
+      "difficulty": 1,
+      "date": "2007-05-09",
+      "course": "CS210"
+    },
+    {
+      "text": "He's a very helpful teacher.  Doesn't have the most interesting lectures, but he is willing to help you if you don't understand something.  Needs to speak louder when teaching.  Almost always gives a chance for extra credit.  Course was not too easy and not too hard.   Much better than Prof. Steflik (CS240).",
+      "score": 2,
+      "difficulty": 3,
+      "date": "2007-03-12",
+      "course": "CS211"
+    },
+    {
+      "text": "Extremely helpful! whatever I didnt understand i just emailed him  or went to his office and he was always there! I always felt that he was like a friend who was helping u to learn the material  and not the typical dry and distance student-professor relationship, he even helped me with a question about programming way after the class was done! A+",
+      "score": 5,
+      "difficulty": 3,
+      "date": "2006-12-24",
+      "course": "CS211"
+    },
+    {
+      "text": "be prepared to hear alot about the turring machine!  also he enjoys wikipedia alot.  easy going and fun prof. show up to class, he does tend to give pop quizes.  gives good reviews for the tests.  the final was basically from the review with the exception of a few questions.  if he knows your there and trying he will cut you some slack if not...:/",
+      "score": 4,
+      "difficulty": 2,
+      "date": "2006-12-13",
+      "course": "CS211"
+    },
+    {
+      "text": "Easy going prof, very knowlegable. Wish he would go into more depth. He tends to beat a dead horse (spent 2 weeks on selection sort) because half the class is idiots that can't program anything. Programs are easy if you are the least bit competent.",
+      "score": 3,
+      "difficulty": 1,
+      "date": "2006-06-01",
+      "course": "CS333"
+    },
+    {
+      "text": "Not impressive.  Good points: laid-back, nice, very receptive to questions.  Bad point: doesn't go into sufficient depth on algorithms - a killer at programming time.  No partial credit on programs.  First two tests were easy b/c he gave all the q's and a's beforehand.  Final difficult.  Go to office hours, get bonus points, and you'll be ok.",
+      "score": 2,
+      "difficulty": 3,
+      "date": "2006-05-26",
+      "course": "CS333"
+    },
+    {
+      "text": "Great guy",
+      "score": 5,
+      "difficulty": 2,
+      "date": "2005-09-02",
+      "course": "CS333"
+    },
+    {
+      "text": "Most layed-back guy ever - just don't cheat, and be prepared and you'll be fine.  If you really aren't qualified to take the class (common with grad students) - expect him to really come down on you.  Otherwise his classes are easy and reasonably useful.",
+      "score": 5,
+      "difficulty": 1,
+      "date": "2004-04-27",
+      "course": "CS575"
+    },
+    {
+      "text": "Very good, easy grader, great class! Only CS Professor who hates java, hells yea!",
+      "score": 5,
+      "difficulty": 1,
+      "date": "2004-02-11",
+      "course": "CS333"
+    },
+    {
+      "text": "A great guy who really cares about his students.  His class was interesting and well taught, and he was more than willing to go out of his way for his students.",
+      "score": 5,
+      "difficulty": 3,
+      "date": "2003-12-24",
+      "course": "CS510"
+    },
+    {
+      "text": "No Comments",
+      "score": 5,
+      "difficulty": 1,
+      "date": "2003-05-25",
+      "course": "CS333"
+    },
+    {
+      "text": "Has a great reputation, but is overrated and undedicated. Thinks he's too good for Bing. Has no regular office hours, and doesn't answer emails. Promises to do things and doesn't do them. Obviously has more important things on his mind than students.",
+      "score": 1,
+      "difficulty": 2,
+      "date": "2003-05-24",
+      "course": "CS333"
+    },
+    {
+      "text": "He got skills.  Does not believe in grades, so he tells you the questions and answers of quizes before he gives them.  You learn the good stuff only. Hates on bill gates a lot.",
+      "score": 5,
+      "difficulty": 3,
+      "date": "2003-04-07",
+      "course": "CS333"
+    },
+    {
+      "text": "I love Linux and hate Bill for wasting my time.",
+      "score": 5,
+      "difficulty": 1,
+      "date": "2003-03-04",
+      "course": "CS333"
+    },
+    {
+      "text": "hottie!!! such a wonderful person to know",
+      "score": 4,
+      "difficulty": 3,
+      "date": "2003-03-01",
+      "course": "CS"
+    },
+    {
+      "text": "He is the best. He knows the stuff very very well and is very very very helpful",
+      "score": 5,
+      "difficulty": 1,
+      "date": "2003-02-20",
+      "course": "CS575"
+    }
+  ]
+}

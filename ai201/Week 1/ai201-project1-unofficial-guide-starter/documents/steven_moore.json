@@ -1,0 +1,535 @@
+{
+  "professor": "Steven Moore",
+  "source": "RateMyProfessors",
+  "url": "https://www.ratemyprofessors.com/professor/1962969",
+  "department": "Computer Science",
+  "overall_rating": 4.6,
+  "num_ratings": 75,
+  "reviews": [
+    {
+      "text": "His passion is infectious. Great teacher, breaks down complicated ideas into simple to understand metaphors/pictures. Really fun projects and labs. Best CS professor.",
+      "score": 5,
+      "difficulty": 1,
+      "date": "2025-04-18",
+      "course": "CS110"
+    },
+    {
+      "text": "amazing professor, he explains things in a way that's so easy to understand. there's 15 minutes of hw per week and he's always available to help if you need it. despite the class being a bit populated (around 80 people) he's super approachable and willing to work with you. can't recommend enough",
+      "score": 5,
+      "difficulty": 1,
+      "date": "2025-01-18",
+      "course": "CS110"
+    },
+    {
+      "text": "This professor is a very patient and calm explainer. He is very open to answering any questions and has a warm and friendly vibe. Everything he goes over can be found on the course site, and each chapter is organized very well and you can review what you didnt quite get outside of class and as long as you do that you will get it.",
+      "score": 5,
+      "difficulty": 2,
+      "date": "2024-12-20",
+      "course": "CS110"
+    },
+    {
+      "text": "professor moore is an amazing cs teacher. Makes things easy to understand and will always help you if you need it. Really nice guy so if you want to approach him with anything, he is cool to talk to. attendance isnt mandatory but he goes over homework and exercises in class. Labs are chill if you are willing to ask for help.",
+      "score": 5,
+      "difficulty": 2,
+      "date": "2024-12-12",
+      "course": "CS110"
+    },
+    {
+      "text": "Easy homework. Fantastic explainer. Clear, concise, dismissed class early often.",
+      "score": 5,
+      "difficulty": 1,
+      "date": "2024-11-10",
+      "course": "CS110"
+    },
+    {
+      "text": "Fantastic professor giving great fundamentals to CS and coding.\nvery knowledgeable and I'm really thankful to have had him as a professor.\n\njust do your homework they're the only things the course was graded on and the final project is alot of fun.\n\nreally simple to follow along in and don't be shy to talk to him if you need any help with anything!",
+      "score": 5,
+      "difficulty": 2,
+      "date": "2024-08-17",
+      "course": "CS110"
+    },
+    {
+      "text": "Professor Moore is very approachable and easy to understand. His \"lectures\" are not really lectures; instead, he works through a previous or current assignment together with the class so everyone understands what to do. The workload is easily manageable and you get to choose what to do for your final, which makes it enjoyable.",
+      "score": 5,
+      "difficulty": 2,
+      "date": "2024-05-31",
+      "course": "CS110"
+    },
+    {
+      "text": "Going into this class I had 0 knowledge of coding, but Professor Moore it easily understandable. The workload for this class is the best. Only like 2-3 (15-minute) assignments + a lab (20 mins) a week. Also, he is Extremely knowledge in coding, if you ever have an issue, he usually resolves it immediately; + he is super nice and caring. Great guy.",
+      "score": 5,
+      "difficulty": 2,
+      "date": "2024-05-04",
+      "course": "CS110"
+    },
+    {
+      "text": "Moore is a good guy, the class just moves at a fast pace, especially if you lack programming experience. Go to lab help hours, take decent notes, and pick a cooperative partner for the final project and you will be fine. He is very well-versed in his field, but don't hesitate to ask him questions. Also, find a good TA!",
+      "score": 4,
+      "difficulty": 3,
+      "date": "2023-12-23",
+      "course": "CS110"
+    },
+    {
+      "text": "Lowkey an easy class if you just listen to what he says in the lecture. Gives a lot of extra credit on the projects so easy to do good if you pay attention and just follow the instructions. Lab instructions can get a little confusing but you have the ability to resubmit if 50%+ grade to begin with so don't stress out. Projects are kinda light.",
+      "score": 5,
+      "difficulty": 3,
+      "date": "2023-12-23",
+      "course": "CS110"
+    },
+    {
+      "text": "Professor Moore made comp sci engaging and interesting, when I was unsure at the beginning of the semester. He cracks multiple jokes throughout lectures and is overall a great guy. Explanations on the code shown and topics felt a bit rushed toward the end of the semester, but overall were generally simple to follow if you pay attention.",
+      "score": 4,
+      "difficulty": 3,
+      "date": "2023-12-11",
+      "course": "CS110"
+    },
+    {
+      "text": "I miss this man every day. If only every CS Professor was like him.\n\nMade me love CS right as I was going to give up.\n\nI hope to work with him again super soon :)",
+      "score": 5,
+      "difficulty": 3,
+      "date": "2022-12-09",
+      "course": "CS110"
+    },
+    {
+      "text": "I love Professor Moore. He is literally the absolute best and I would 100% have him again if I had the opportunity. The class was very easy. He had exercises everyday that were very simple and that he would help you with. The labs and exams were also very easy and the TAs helped a lot with that.",
+      "score": 5,
+      "difficulty": 1,
+      "date": "2022-05-26",
+      "course": "CS105"
+    },
+    {
+      "text": "Great professor if you know what you're doing beforehand and/or you're on top of the lectures he gives you. It starts off easy so people without any programming background won't have problems, but it picks up pace quickly, especially towards the end of the semester. Still very manageable as long as you don't slack off on assignments/fall behind.",
+      "score": 5,
+      "difficulty": 2,
+      "date": "2022-01-06",
+      "course": "CS110"
+    },
+    {
+      "text": "very easy class-- if you are unsure about a lab then go to lab hours and have the TA help; he lets us out of class early most days; he doesn't take attendance but u kinda have to go to class to learn the stuff",
+      "score": 5,
+      "difficulty": 1,
+      "date": "2021-12-22",
+      "course": "CS105"
+    },
+    {
+      "text": "Prof. Moore is a nice person with cool occasional jokes! The class is decent, although he can work on clarity while explaining concepts. In the second half of the semester, he rushed through concepts and mostly coded on the screen with little explanations. Nevertheless, still an ok teacher!",
+      "score": 3,
+      "difficulty": 3,
+      "date": "2021-12-21",
+      "course": "CS110"
+    },
+    {
+      "text": "Professor Moore is by far the best Professor I've had so far. Like most people taking CS 110, I had minimal experience with comp sci before the class. Despite this, Professor Moore was able to explain things in a way that gave me a deeper understanding of the material. The class was fun, the assignments were useful, and I loved the final project.",
+      "score": 5,
+      "difficulty": 2,
+      "date": "2021-12-21",
+      "course": "CS110"
+    },
+    {
+      "text": "Professor Moore is the best. He always gave help if you needed it and explained things well (which was very helpful given my lack of experience in cs). The labs sometimes took 6+ hours but other than that, there's not too much other work.",
+      "score": 5,
+      "difficulty": 3,
+      "date": "2021-12-18",
+      "course": "CS110"
+    },
+    {
+      "text": "Honestly me best professor this semester. Id never done computer science before but he makes it so easy to understand from a conceptual level. If youre not 100% interested in the field, youre going to hate not only him but also your next 4 years in the Major. If you do like comp sci, you Will absolutely not regret selecting him for your courses.",
+      "score": 5,
+      "difficulty": 4,
+      "date": "2021-12-14",
+      "course": "CS110"
+    },
+    {
+      "text": "Awesome professor! Honestly one of the best I had this semester. He is so funny in class, is supppper knowledgeable about the course, and you can obviously see how much he loves it. Labs are okay, not too hard, and not too simple. He is available outside of class which is great and the TA is super cool too.",
+      "score": 5,
+      "difficulty": 3,
+      "date": "2021-12-10",
+      "course": "CS110"
+    },
+    {
+      "text": "While this class may deviate from the track of 110 a bit Moore makes the experience painless. Please have him as a prof at least once in your cs roadmap.",
+      "score": 5,
+      "difficulty": 3,
+      "date": "2021-11-17",
+      "course": "CS120"
+    },
+    {
+      "text": "I took CS110 in summer where materials are super-condensed. Moore gives no late penalty on lab. I am DUMB in CS, even if I watch his lectures and attend classes I don't get know the concepts. But he would actually spend 2+ Hours outside of class time EACH DAY if I went to him. PLEASE RESPECT AND BELIEVE HIM WHEN HE SAY HE UNDERSTANDS YOU. HES BEST!",
+      "score": 5,
+      "difficulty": 4,
+      "date": "2021-06-30",
+      "course": "CS110"
+    },
+    {
+      "text": "CS 105 was a relatively fair class given the fact that the grade is mostly based on weekly labs and three exams, which were similar to labs (had multiple days to work on exams). Professor Moore responds pretty quickly if you have questions about the material. Otherwise, you can probably find what you are looking for with a quick Google search.",
+      "score": 4,
+      "difficulty": 2,
+      "date": "2021-06-03",
+      "course": "CS105"
+    },
+    {
+      "text": "The majority of the work in the class was fairly straightforward, particularly the first few weeks. Lecture slides have very helpful information when it comes to completing labs, and 99% of issues you may run into can be resolved via Google. A few chapters were more difficult than others but nothing terribly difficult and he grades very fairly.",
+      "score": 5,
+      "difficulty": 2,
+      "date": "2021-05-25",
+      "course": "CS105"
+    },
+    {
+      "text": "Super easy class! it was online due to covid so there was no lecture time, but he posted recorded lectures that were like 20 min total for an entire chapter. A lot of stuff I had to look up how to do myself or ask classmates but overall super easy. Grade composed of three exams, weekly labs, quizzes (graded on completion) and exercises (completeion",
+      "score": 5,
+      "difficulty": 1,
+      "date": "2021-05-24",
+      "course": "CS105"
+    },
+    {
+      "text": "Moore is a great professor; I had him for 110 and 120. Sometimes the material got tough but he is always willing to help and makes ample time to do so. Also very friendly and easy to talk to. A great choice for the classes he teaches.",
+      "score": 5,
+      "difficulty": 4,
+      "date": "2021-05-21",
+      "course": "CS120"
+    },
+    {
+      "text": "Took freshman year and am now a sophomore. Hands down best professor I've ever had! Super caring, decent amount of work, but most importantly the skills you learn will carry you through computer science.",
+      "score": 5,
+      "difficulty": 3,
+      "date": "2021-01-15",
+      "course": "CS110"
+    },
+    {
+      "text": "Just take this class. Easy A. Learned a lot from this class.",
+      "score": 5,
+      "difficulty": 2,
+      "date": "2020-12-20",
+      "course": "CS105"
+    },
+    {
+      "text": "This class was remote this semester and so easy. Don't bother buying the textbooks, because the instructions are step by step and if you're confused, you can google it or use his videos. Everything is straightforward with a lab due every week (50%), 2 exams (10% each), a final (15%) and small assignments that you get credit just for doing (15%).",
+      "score": 5,
+      "difficulty": 1,
+      "date": "2020-12-10",
+      "course": "CS105"
+    },
+    {
+      "text": "His first semester teaching remotely and cs105. Made all of the assignments extremely straight forward. Great professor.",
+      "score": 5,
+      "difficulty": 2,
+      "date": "2020-12-03",
+      "course": "CS105"
+    },
+    {
+      "text": "Prof Moore is a good guy and a good teacher. He knows that group projects can suck but he allows different kids in the same group to get different grades (thank God). He made a difficult class easier than I expected if you do the work and go to class. Make sure you go to class. All of the stuff you learn leads up to one giant project at the end",
+      "score": 4,
+      "difficulty": 2,
+      "date": "2020-05-20",
+      "course": "CS110"
+    },
+    {
+      "text": "Steven Moore is a fantastic lecturer. He truly cares about his students. If you can get him as a lecturer, DO IT!",
+      "score": 5,
+      "difficulty": 2,
+      "date": "2020-04-28",
+      "course": "CS120"
+    },
+    {
+      "text": "Super nice guy and good teacher. Lectures were informative.",
+      "score": 5,
+      "difficulty": 2,
+      "date": "2020-01-22",
+      "course": "CS110"
+    },
+    {
+      "text": "Honestly one of the best professors at Binghamton. CS 240 is the most important course that you will take as a CS major and Moore not only makes the class enjoyable, but explains the concepts clearly. Moore wants you learn the concepts and wants you to well in the course. You can literally ask him any question and he will explain it clearly for you",
+      "score": 5,
+      "difficulty": 3,
+      "date": "2019-12-14",
+      "course": "CS240"
+    },
+    {
+      "text": "Steven is such an understanding and caring professor. He really wants to help you succeed in the course, even if you're not the best at the class. Definitely recommend him.",
+      "score": 5,
+      "difficulty": 4,
+      "date": "2019-12-10",
+      "course": "CS110"
+    },
+    {
+      "text": "Great at explaining CS concepts through simple examples. Easy to reach online outside of class and more than willing to help with whatever questions you may have.",
+      "score": 5,
+      "difficulty": 3,
+      "date": "2019-11-05",
+      "course": "CS110"
+    },
+    {
+      "text": "I had Steven for cs 110 and 120 and he is a very knowledgable, nice, and interesting guy. He wants to see his students succeed and is pretty easily accessible. Both the courses weren't particularly hard, but you have to put some work in. Cs 110 is based around labs whereas 120 is more project oriented. Lecture attendance isn't vital but it helps.",
+      "score": 4,
+      "difficulty": 3,
+      "date": "2019-06-26",
+      "course": "CS110"
+    },
+    {
+      "text": "He's a good professor, but everything is based on the lectures. If you don't go to his lectures, you'll have no idea whats going on so make sure you have a buddy in that class for notes when you miss class. Go to extra help if you have trouble because everything is built off of the previous lecture. Good professor but not an easy A.",
+      "score": 4,
+      "difficulty": 4,
+      "date": "2019-05-21",
+      "course": "CS120"
+    },
+    {
+      "text": "This dude is great. His lectures are very comprehensive and you can ask any question; he'll always give feedback. The grading is super fair as long as you stay on top of your labs. Some of them are challenging but not impossible. Test difficulty isn't bad as long as you're paying attention in lecture. I would take Moore for the entire major",
+      "score": 5,
+      "difficulty": 3,
+      "date": "2019-05-14",
+      "course": "CS240"
+    },
+    {
+      "text": "So far the best CS professor I have taken so far. The grade distribution of the class is very fair. Steve teaches the content in an easy to understand manner. However the class is not an easy A, still, need to put in the work. Overall I would definitely take him again if given the chance.",
+      "score": 5,
+      "difficulty": 3,
+      "date": "2019-04-27",
+      "course": "CS240"
+    },
+    {
+      "text": "Moore's class was tough for me since he teaches at a fast rate. I would suggest learning python before starting this class. It isn't so easy for people who have no experience programming. He taught the class kind of assuming everyone was familiar with everything cs related. Your grade focuses on labs and the final project so tests arent important.",
+      "score": 4,
+      "difficulty": 3,
+      "date": "2018-12-22",
+      "course": "CS110"
+    },
+    {
+      "text": "He is such an amazing professor for a first CS course, he teaches the subject which can be very difficult for a beginner super well and clear. His TA's are also good and work very well. I took this class and decided to switch majors for my next semester but although I found CS wasn't for me the class was still one of my favorites because of him.",
+      "score": 5,
+      "difficulty": 4,
+      "date": "2018-12-13",
+      "course": "CS110"
+    },
+    {
+      "text": "Professor Moore is kind and has a good sense of humor. I just personally had difficulties retaining anything from his lectures, even if I was able to take detailed notes. Luckily, you can still pass if you do well on the labs and not the midterms, but I'd definitely make sure to look over all the nuances of code and syntax in order to succeed.",
+      "score": 4,
+      "difficulty": 3,
+      "date": "2018-11-07",
+      "course": "CS110"
+    },
+    {
+      "text": "Steven is the best! I had him for CS110 and 120 and he's caring, funny, and explains some tricky material really well. I always enjoyed going to class and I hope I get to take more classes with him. He's a very fair grader as well and curves the tests sometimes.",
+      "score": 5,
+      "difficulty": 4,
+      "date": "2018-07-28",
+      "course": "CS120"
+    },
+    {
+      "text": "Very caring professor - the best at Binghamton.",
+      "score": 5,
+      "difficulty": 4,
+      "date": "2018-06-23",
+      "course": "CS240"
+    },
+    {
+      "text": "Great teacher, I studied c++ for 2 years beforehand and learned more in his class than I did the prior 2 by being forced to look at common memory errors, etc. Has great delivery of the material, if you're a chronic sleeper it won't happen often. You'll usually start with basic C++ and end on graphs and sorting efficiencies.",
+      "score": 5,
+      "difficulty": 4,
+      "date": "2018-06-04",
+      "course": "CS240"
+    },
+    {
+      "text": "Professor Moore is one of the best professors you'll have. He really cares that you do well and will do whatever he can to help you. He understands what it's like to be a student and will try his best to make sure you learn.",
+      "score": 5,
+      "difficulty": 4,
+      "date": "2018-05-14",
+      "course": "CS110"
+    },
+    {
+      "text": "His lectures aren't too boring and you can tell that he really enjoys teaching. He is very helpful if you go to his office hours. The only complaint I have about this class is the labs. The labs are very difficult and time consuming and the TA's are very little help.",
+      "score": 4,
+      "difficulty": 4,
+      "date": "2018-05-09",
+      "course": "CS110"
+    },
+    {
+      "text": "Very good teacher, very kind and understanding and is very knowledgeable",
+      "score": 5,
+      "difficulty": 2,
+      "date": "2018-04-23",
+      "course": "CS110"
+    },
+    {
+      "text": "His class is quite easy for having little to no programming language. Second midterm is difficult, but final is very fair. Do go to office hours as he will literally sit down with you until you understand the material. 10/10 professor!",
+      "score": 5,
+      "difficulty": 3,
+      "date": "2018-04-09",
+      "course": "CS110"
+    },
+    {
+      "text": "Material can be challenging at first, but he will explain harder points over the course of a few classes, so it makes it easy to understand almost everything. Very knowledgable and good with explanations, and one of my favorite teachers/professors I've ever had",
+      "score": 5,
+      "difficulty": 3,
+      "date": "2018-03-14",
+      "course": "CS120"
+    },
+    {
+      "text": "Laid-back, but tests can be hard! Caring and wants to see you do well.",
+      "score": 5,
+      "difficulty": 3,
+      "date": "2017-11-28",
+      "course": "CS110"
+    },
+    {
+      "text": "One of the best CS professors at Binghamton. Opportunities for extra credit. Funny guy; always keeps you engaged with classwork activities. Easy to talk to outside of class as well. The class itself was difficult, probably wouldn't succeed with a lessor professor.",
+      "score": 5,
+      "difficulty": 4,
+      "date": "2017-10-13",
+      "course": "CS120"
+    },
+    {
+      "text": "Best professor I ever had. Helped me so much in CS120 and was so helpful outside of the classroom. Very funny as well, and definitely makes class enjoyable, especially since the material in CS120 is tough. Tests are hard but if you study and go to his office hours you should be fine. Very inspirational and is really passionate about what he does",
+      "score": 5,
+      "difficulty": 5,
+      "date": "2017-09-28",
+      "course": "CS120"
+    },
+    {
+      "text": "Moore is a cool guy. The labs and projects are a nice format. Projects are specific with what needs to be done without spoon feeding the answer (*cough* lander).  Tests are a little weird, often the questions are unclear what exactly he wants but overall they are pretty easy. Also has lots of extra credit for labs. pretty good class.",
+      "score": 4,
+      "difficulty": 2,
+      "date": "2017-05-16",
+      "course": "CS240"
+    },
+    {
+      "text": "Great guy. He's funny, teachers really well, points you to resources if you need them, and is always willing to answer questions, in and out of lecture. I had some personal problems that kept me from submitting work -- he was really understanding when I spoke with him.  It was a fair amount of work, but assignment grading was always really clear.",
+      "score": 5,
+      "difficulty": 3,
+      "date": "2017-05-16",
+      "course": "CS240"
+    },
+    {
+      "text": "CS 120 is a hard class. There will be times where he will explain a concept 3 or 4 times and you still won't understand. That being said, Steven definitely tries his hardest to make sure everyone succeeds. He is extremely generous with his time, so try to take advantage of that if you are struggling.",
+      "score": 5,
+      "difficulty": 4,
+      "date": "2017-05-14",
+      "course": "CS120"
+    },
+    {
+      "text": "Amazing teacher, that will work to whatever extend he needs to help you learn. Some find the subject difficult, and the course is associated many assignments. Be prepared to invest at least a reasonable amount into doing the work. A lot of the grade comes from labs and projects.  He may believe learning best works through  doing.",
+      "score": 5,
+      "difficulty": 3,
+      "date": "2017-04-18",
+      "course": "CS120240"
+    },
+    {
+      "text": "Moore is one of the best teachers I've ever had. CS 110 can be more tricky than it sounds, especially if it's your first time coding. His lectures are good, but sometimes you'll have to go to his office hours to supplement them. If you have a class at the same time, he will do his best to accommodate you. Overall a very caring and great teacher.",
+      "score": 5,
+      "difficulty": 3,
+      "date": "2016-12-07",
+      "course": "CS110"
+    },
+    {
+      "text": "He is the best professor at binghamton. The day I started studying I never found a professor who talk less about grades and more about learning. He answers all your questions with enthusiasm. He will make you more interested in his subjects and his teaching style ? OMG best! he is like a poet, so smoothly makes you connect two topics like a poem",
+      "score": 5,
+      "difficulty": 4,
+      "date": "2016-09-01",
+      "course": "CS580U"
+    },
+    {
+      "text": "Best CS Professor out there! I had no knowledge of CS, and he explained the concepts very well.  If you ask him for help, he'll give his undivided attention to you, to make sure you understand just about anything. His tests are fair and reasonable, nothing he hasn't taught to you about. Great teacher.",
+      "score": 5,
+      "difficulty": 4,
+      "date": "2016-07-08",
+      "course": "CS110"
+    },
+    {
+      "text": "Extremely likable and funny. VERY willing to entertain questions. Gave practice tests that were good indications of exams. Happy to help you at office hours. Textbook is useful, but you won't need it if you take good notes. Can't even stress how nice he is; it makes his class really enjoyable.",
+      "score": 5,
+      "difficulty": 3,
+      "date": "2016-06-25",
+      "course": "CS120"
+    },
+    {
+      "text": "This guy is the bomb",
+      "score": 3,
+      "difficulty": 1,
+      "date": "2016-04-17",
+      "course": "CS120"
+    },
+    {
+      "text": "Very clear at explaining topics, and goes into a lot of detail on even simple things. Assumes basic coding knowledge but starts C++ and data structures from scratch. Only a few projects, labs, and tests - one of the easiest workloads I've had in a CS class.  Cares that students learn and very open to questions.",
+      "score": 5,
+      "difficulty": 3,
+      "date": "2016-04-11",
+      "course": "CS240"
+    },
+    {
+      "text": "He is the best professor ever. There is no chance you won't like him.",
+      "score": 5,
+      "difficulty": 2,
+      "date": "2016-02-13",
+      "course": "CS140"
+    },
+    {
+      "text": "If it wasn't for the attendance and a few labs I missed, I would get an A. Shame on me. But overall, he's a very helpful and approachable professor. His teaching style was wonderful so I took another class from him this semester.",
+      "score": 5,
+      "difficulty": 2,
+      "date": "2016-02-02",
+      "course": "CS140"
+    },
+    {
+      "text": "Great Professor ever!",
+      "score": 5,
+      "difficulty": 1,
+      "date": "2015-12-30",
+      "course": "CS140"
+    },
+    {
+      "text": "Best class ever! He is so helpful.",
+      "score": 4,
+      "difficulty": 2,
+      "date": "2015-12-18",
+      "course": "CS342"
+    },
+    {
+      "text": "Listen to him, and you will definitely learn! Explains tough things easily. Doesn't have that annoying \"Professor I know all\" behavior, openly accepts his mistakes if he makes them. He's a funny and helpful person. One down side is he basically gives good grades to everyone. So, even if you work hard, you'll get the same grade as everyone else.",
+      "score": 5,
+      "difficulty": 2,
+      "date": "2015-12-17",
+      "course": "CS140"
+    },
+    {
+      "text": "Labs are tough and long, could not complete course on time, so giving lab assignments even during exams. The toughest lab during exams, so no time to work for it hence no knowledge gained.",
+      "score": 3,
+      "difficulty": 3,
+      "date": "2015-12-09",
+      "course": "CS580"
+    },
+    {
+      "text": "Best class ever!",
+      "score": 5,
+      "difficulty": 3,
+      "date": "2015-11-14",
+      "course": "CS342"
+    },
+    {
+      "text": "Claimed to teach assuming no prior knowledge, yet asks if we knew certain stuff already. Only people who have prior knowledge of coding did decently well, and even then they said that they didn't understand how anyone else could do the labs on their own. Also asks about how he is doing as a teacher often, yet does not apply advice given.",
+      "score": 1,
+      "difficulty": 5,
+      "date": "2015-01-22",
+      "course": "CS211"
+    },
+    {
+      "text": "The bottom-line here is that Moore simply does not belong in a teaching position. He has no passion for helping students learn and frankly has too much apathy for his instruction to be helpful. Generally means well, but this man is a coder and that is where his abilities end.",
+      "score": 1,
+      "difficulty": 4,
+      "date": "2015-01-11",
+      "course": "CS211"
+    },
+    {
+      "text": "He didn't give the grading criteria for the class until a week before the final, which isn't okay. The lecture slides are extremely general and he goes way too fast. I learned the material on my own rather than sit through his useless lectures. Assignments are pretty tough, start early and use the textbook to your advantage.",
+      "score": 2,
+      "difficulty": 4,
+      "date": "2014-12-17",
+      "course": "CS211"
+    },
+    {
+      "text": "Lectures are hard to follow and are a waste of time. He said on day 1 that he would teach the class assuming you had never coded before, yet only those who have coded before do well. He does not explain the material, and then expects us to do labs which even the TA's find unreasonably hard. He has no business teaching this class, or any class.",
+      "score": 1,
+      "difficulty": 4,
+      "date": "2014-12-14",
+      "course": "CS211"
+    }
+  ]
+}

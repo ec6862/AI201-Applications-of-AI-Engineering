@@ -1,0 +1,66 @@
+{
+  "professor": "Jeremy Blackburn",
+  "source": "RateMyProfessors",
+  "url": "https://www.ratemyprofessors.com/professor/2683571",
+  "department": "Computer Science",
+  "overall_rating": 3.1,
+  "num_ratings": 8,
+  "reviews": [
+    {
+      "text": "I admire Prof. Blackburn's teaching. His discussions are so engaging that I'm completely hooked on this course. He pushes me to think deeply, welcomes every viewpoint, and keeps conversations real and unfiltered. The paper-based quizzes expanded my understanding, and his strictness keeps the class fair and focused.",
+      "score": 5,
+      "difficulty": 3,
+      "date": "2025-11-23",
+      "course": "CS-515"
+    },
+    {
+      "text": "Favorite class I've taken in my time at Bing. Grade breakdown is straight forward, 3 part group-projects worth 85% of grade and then 15% quizzes on readings. FASCINATING readings, many on his publications, a nice break from trad CS courses heavy in theory. Incrementally work on your projects and you'll do good. Is what you make it. Follow direction",
+      "score": 5,
+      "difficulty": 4,
+      "date": "2024-12-21",
+      "course": "CS-515"
+    },
+    {
+      "text": "20 plus papers with paper quizzes. More than half of the class gets zeros on most of the paper quizzes. Very heavy work. Avoid if possible.",
+      "score": 1,
+      "difficulty": 5,
+      "date": "2024-10-25",
+      "course": "CS-515"
+    },
+    {
+      "text": "The slides are quite difficult to comprehend. Very difficult to understand the concepts. There are a lot of discussions in the class room due to which the main objective of the class is often missed. Highly recommend to take a different class or professor for the same subject.",
+      "score": 1,
+      "difficulty": 4,
+      "date": "2024-05-30",
+      "course": "CS-551"
+    },
+    {
+      "text": "Class is only graded by a few projects -- if you have a bad day and do bad on one, there goes your grade! Hard to keep track of where I was doing in the class because of this. Don't take this class if you're lonely, and avoid this professor if possible.",
+      "score": 2,
+      "difficulty": 4,
+      "date": "2024-05-30",
+      "course": "CS451"
+    },
+    {
+      "text": "Great Professor! Tries his best to help students and genuinely cares about whether people are learning something. Of course, there are some hiccups as he is trying to teach Rust - a quite complex programming language - but not many schools will be teaching a Systems Programming course in Rust! Great opportunity to learn.",
+      "score": 5,
+      "difficulty": 3,
+      "date": "2024-05-17",
+      "course": "CS-551"
+    },
+    {
+      "text": "He is the best and coolest professor. He genuinely cares if you learn something useful that will help you in long run instead of going through textbooks. He is a very knowledgeable person, and grades fairly.",
+      "score": 5,
+      "difficulty": 4,
+      "date": "2023-01-16",
+      "course": "CS-515"
+    },
+    {
+      "text": "stay away from this guy... terrible",
+      "score": 1,
+      "difficulty": 1,
+      "date": "2021-11-26",
+      "course": "AA1123"
+    }
+  ]
+}
