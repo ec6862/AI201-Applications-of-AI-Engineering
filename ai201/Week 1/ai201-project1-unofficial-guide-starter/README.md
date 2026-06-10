@@ -14,6 +14,12 @@
      Example: "Student reviews of CS professors at [university] — useful because official
      course descriptions don't reflect teaching style, exam difficulty, or workload." -->
 
+     The domain I chose was "Student Reviews of CS Professors at Binghamton University". I specifically chose 10 professors that I took over the years,
+     and had lots of reviews under their page (10+). Most of them were relatively good, but there are some bad apples with a few of them. I also took 
+     a few professors that had few ratings (~10), while some had more (~50+). The knowledge is hard to find otherwise as students often communicate about
+     their professors either in-person, online in their own conversations, or to each other. Ratemyprofessors is the only site that you are able to accurately
+     know what else goes on in a professor's classroom, outside of contacting students otherwise.
+
 ---
 
 ## Document Sources
@@ -22,18 +28,18 @@
      Be specific: include URLs, subreddit names, forum thread titles, or file names.
      Aim for variety — sources that together cover different subtopics or perspectives. -->
 
-| # | Source | Type | URL or file path |
-|---|--------|------|-----------------|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
-| 5 | | | |
-| 6 | | | |
-| 7 | | | |
-| 8 | | | |
-| 9 | | | |
-| 10 | | | |
+| # | Source | Description | URL or location |
+|---|--------|-------------|-----------------|
+| 1 | RateMyProfessors | Mike Lewis | https://www.ratemyprofessors.com/professor/166445 |
+| 2 | RateMyProfessors | Zerksis Umrigar | https://www.ratemyprofessors.com/professor/1582121 |
+| 3 | RateMyProfessors | Thomas Bartenstein | https://www.ratemyprofessors.com/professor/1789308 |
+| 4 | RateMyProfessors | George Weinschenk | https://www.ratemyprofessors.com/professor/1549122 |
+| 5 | RateMyProfessors | David Garrison | https://www.ratemyprofessors.com/professor/556289 |
+| 6 | RateMyProfessors | Jeremy Blackburn | https://www.ratemyprofessors.com/professor/2683571 |
+| 7 | RateMyProfessors | Kenneth Chiu | https://www.ratemyprofessors.com/professor/932699 |
+| 8 | RateMyProfessors | Lijun Yin | https://www.ratemyprofessors.com/professor/181536 |
+| 9 | RateMyProfessors | Steven Moore | https://www.ratemyprofessors.com/professor/1962969 |
+| 10 |  RateMyProfessors | Patrick Madden | https://www.ratemyprofessors.com/professor/140813 |
 
 ---
 
@@ -48,11 +54,29 @@
 
 **Chunk size:**
 
+     350 characters limit, so (~150 tokens). Chunk base on review boundary, with 350 char as validation check. (as a review with 50 characters could get spliced with another).
+
 **Overlap:**
+
+     0.
 
 **Why these choices fit your documents:**
 
+     RateMyProfessor limits each review to only 350 characters, so this should be the max chunk size for each review. This is roughly about 60-80 words, translating to 80-100 tokens. By chunking slightly larger than that (around 120-150), it guarantees each review is captured entirely without any splitting.
+
+     Because there is a strict limit of 350 characters, there should be 0 overlap to avoid confusing two different reviews.
+
+     Chunk should contain:
+          - professor name
+          - metadata
+          - course tag
+          - score
+          - difficulty
+          - date
+
 **Final chunk count:**
+
+     612..?
 
 ---
 
@@ -64,9 +88,9 @@
      Consider: context length limits, multilingual support, accuracy on domain-specific text,
      latency, and local vs. API-hosted. -->
 
-**Model used:**
+**Model used:** all-MiniLM-L6-v2 via sentence-transformers
 
-**Production tradeoff reflection:**
+**Production tradeoff reflection:** without cost, accuracy on domain-specific text would be priority. As RMP has small context, and is in English only, the only tradeoffs that would bring me to another model is whether that model can accurately distinguish better or not.
 
 ---
 
@@ -81,8 +105,11 @@
 
 **System prompt grounding instruction:**
 
+"Answer the question using only the information in the provided documents. If the documents don't contain enough information to answer, say 'I don't have enough information on that', and do not use outside context. Every answer should be cited with a reference by their number and date. If a professor is named in the question, the answer must not contain another professor's name. If the top reviews have polarizing disagreements, acknowledge so in the answer."
+
 **How source attribution is surfaced in the response:**
 
+Every answer should be cited with a reference by their number and date.
 ---
 
 ## Evaluation Report
@@ -93,11 +120,11 @@
 
 | # | Question | Expected answer | System response (summarized) | Retrieval quality | Response accuracy |
 |---|----------|-----------------|------------------------------|-------------------|-------------------|
-| 1 | | | | | |
-| 2 | | | | | |
-| 3 | | | | | |
-| 4 | | | | | |
-| 5 | | | | | |
+| 1 | How does Bartenstein prepare his lectures? | Lectures are slow-paced, irrelevant to test | "dry, painfully boring" | Relevant | Accurate |
+| 2 | Does Steven Moore assign weekly coding homework, or is it just a few big projects? | a few projects | assigns few short assignments | Relevant | Accurate |
+| 3 | Which professor is the best to take for CS310? | Mike Lewis | Not enough information on that | Off-target | Not accurate |
+| 4 | How are Lijun's homeworks? | Very difficult, often taking hours| lots of extra credit, but very different from what he teaches | Relevant | Accurate |
+| 5 | Weinschenk's 301 course, is it relevant to a CS course? | No | Polarizing disagreements | Relevant | Partially accurate |
 
 **Retrieval quality:** Relevant / Partially relevant / Off-target  
 **Response accuracy:** Accurate / Partially accurate / Inaccurate
@@ -117,13 +144,13 @@
      "The embedding model treated the professor's nickname as out-of-vocabulary and returned
      results from an unrelated review" is an explanation. -->
 
-**Question that failed:**
+**Question that failed:** Who professor is best to take for CS310?
 
-**What the system returned:**
+**What the system returned:** Not enough information, Steven Moore (CS110)
 
-**Root cause (tied to a specific pipeline stage):**
+**Root cause (tied to a specific pipeline stage):** The embeddings caused most of the CS courses to be relevant to each other, but cannot distinguish that CS310 and CS110 are VERY different courses, instead saying they are relevant to each other.
 
-**What you would change to fix it:**
+**What you would change to fix it:** Add a distinguisher for the CS courses, individualizing them.
 
 ---
 
@@ -133,9 +160,10 @@
      Answer both questions with at least 2–3 sentences each. -->
 
 **One way the spec helped you during implementation:**
+     It helped guide Claude to understand what I was trying to build, with careful instructions and tools to implement.
 
 **One way your implementation diverged from the spec, and why:**
-
+     The drawing accidentally had wrong tools, but Claude was able to understand the necessary tools I was trying to use because of the previous statements in the doc.
 ---
 
 ## AI Usage
@@ -151,12 +179,13 @@
 
 **Instance 1**
 
-- *What I gave the AI:*
-- *What it produced:*
-- *What I changed or overrode:*
+- *What I gave the AI:* 
+     I asked Claude to produce the ingesting and chunking section from planning.md. I asked it to analyze the doc, check chunk size + overlap requirements, and returned proper chunk sizes.
+- *What it produced:* proper chunk sizes + metadatas
+- *What I changed or overrode:* Re-added labels to contain more relevant information for LLM
 
 **Instance 2**
 
-- *What I gave the AI:*
-- *What it produced:*
-- *What I changed or overrode:*
+- *What I gave the AI:* I also asked Claude for assistance in building generate.py.
+- *What it produced:* Implemented the generation algorithm, left grounding instructions blank
+- *What I changed or overrode:* wrote the grounding instruction and revised with Claude's tip

@@ -101,7 +101,7 @@ Guiding questions:
 | # | Question | Expected answer |
 |---|----------|-----------------|
 | 1 | Which professor is the best to take for CS310?| Mike Lewis, should be the only one |
-| 2 | Does Steven Moore assign weekly coding homework, or is it just a few big projects? | Projects |
+| 2 | Does Steven Moore assign weekly coding homework, or is it just a few big projects? | a few projects |
 | 3 | How does Bartenstein prepare his lectures? | Lectures are slow-paced, irrelevant to test |
 | 4 | How are Lijun's homeworks? | Very hard, often taking hours |
 | 5 | Weinschenk's 301 course, is it relevant to a CS course? | No, very long assignments and is primarily a writing course. |
